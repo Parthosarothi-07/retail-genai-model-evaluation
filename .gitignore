@@ -1,0 +1,41 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets - never commit API keys
+.env
+*.key
+
+# Data and model files (large or licensed)
+data/*
+!data/.gitkeep
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+lora_weights/
+checkpoints/
+
+# Big media
+*.mp4
+*.mov
+
+# University material (copyright)
+*brief*
+*Brief*
+*slides*
+*Slides*
+lecture*/
+Lecture*/
+*Assignment*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

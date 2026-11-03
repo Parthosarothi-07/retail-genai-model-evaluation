@@ -1,0 +1,13 @@
+# Install PyTorch with CUDA first (see README), then:  pip install -r requirements.txt
+torch_geometric>=2.5
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+tabulate
+tqdm
+python-dotenv
+jupyter
+ipykernel
+nbformat
