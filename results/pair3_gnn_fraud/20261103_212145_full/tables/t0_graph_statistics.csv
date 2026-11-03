@@ -1,0 +1,5 @@
+,max_degree_cap,full_num_edges_undirected,full_avg_degree,full_edge_homophily,full_fraud_neighbour_fraud_ratio,full_benign_neighbour_benign_ratio,used_num_edges_undirected,used_avg_degree,used_edge_homophily,used_fraud_neighbour_fraud_ratio,used_benign_neighbour_benign_ratio
+Homo (capped),100.0,4398392,736.5023,0.9488,0.0859,0.9736,1039238,174.0184,0.9064,0.1327,0.9505
+U-P-U,,175608,29.4052,0.7852,0.1767,0.8765,175608,29.4052,0.7852,0.1767,0.8765
+U-S-U (capped),100.0,3566479,597.2001,0.9556,0.0672,0.9773,905394,151.6065,0.9186,0.1179,0.9574
+U-V-U,,1036737,173.5996,0.9611,0.0642,0.9801,1036737,173.5996,0.9611,0.0642,0.9801

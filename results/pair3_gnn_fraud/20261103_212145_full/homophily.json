@@ -1,0 +1,67 @@
+{
+  "dataset": {
+    "num_nodes": 11944,
+    "num_labelled": 8639,
+    "num_fraud": 821,
+    "fraud_rate": 0.09503414747077207,
+    "num_features": 25
+  },
+  "relations": [
+    {
+      "relation": "homo",
+      "max_degree_cap": 100,
+      "full_num_edges_undirected": 4398392,
+      "full_avg_degree": 736.5023442732753,
+      "full_edge_homophily": 0.9487717877093278,
+      "full_fraud_neighbour_fraud_ratio": 0.08587410468915672,
+      "full_benign_neighbour_benign_ratio": 0.973647487857552,
+      "used_num_edges_undirected": 1039238,
+      "used_avg_degree": 174.0184192900201,
+      "used_edge_homophily": 0.9063783581051243,
+      "used_fraud_neighbour_fraud_ratio": 0.13270195298271176,
+      "used_benign_neighbour_benign_ratio": 0.9505185062033709
+    },
+    {
+      "relation": "net_upu",
+      "max_degree_cap": null,
+      "full_num_edges_undirected": 175608,
+      "full_avg_degree": 29.405224380442064,
+      "full_edge_homophily": 0.7852180049124045,
+      "full_fraud_neighbour_fraud_ratio": 0.17670160472313975,
+      "full_benign_neighbour_benign_ratio": 0.8764996196086846,
+      "used_num_edges_undirected": 175608,
+      "used_avg_degree": 29.405224380442064,
+      "used_edge_homophily": 0.7852180049124045,
+      "used_fraud_neighbour_fraud_ratio": 0.17670160472313975,
+      "used_benign_neighbour_benign_ratio": 0.8764996196086846
+    },
+    {
+      "relation": "net_usu",
+      "max_degree_cap": 100,
+      "full_num_edges_undirected": 3566479,
+      "full_avg_degree": 597.2001004688547,
+      "full_edge_homophily": 0.955624280910961,
+      "full_fraud_neighbour_fraud_ratio": 0.06718726535515843,
+      "full_benign_neighbour_benign_ratio": 0.9772715214534868,
+      "used_num_edges_undirected": 905394,
+      "used_avg_degree": 151.60649698593437,
+      "used_edge_homophily": 0.9186415385223544,
+      "used_fraud_neighbour_fraud_ratio": 0.11789917316999125,
+      "used_benign_neighbour_benign_ratio": 0.9573540978313141
+    },
+    {
+      "relation": "net_uvu",
+      "max_degree_cap": null,
+      "full_num_edges_undirected": 1036737,
+      "full_avg_degree": 173.5996316141996,
+      "full_edge_homophily": 0.9610847218935594,
+      "full_fraud_neighbour_fraud_ratio": 0.06419153365718251,
+      "full_benign_neighbour_benign_ratio": 0.9801292007179128,
+      "used_num_edges_undirected": 1036737,
+      "used_avg_degree": 173.5996316141996,
+      "used_edge_homophily": 0.9610847218935594,
+      "used_fraud_neighbour_fraud_ratio": 0.06419153365718251,
+      "used_benign_neighbour_benign_ratio": 0.9801292007179128
+    }
+  ]
+}
