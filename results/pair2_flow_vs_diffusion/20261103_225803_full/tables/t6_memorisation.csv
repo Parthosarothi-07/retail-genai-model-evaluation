@@ -1,0 +1,17 @@
+method,sampler,steps,mem_nn_median,mem_nn_median_test_ref,mem_near_copy_share
+DDPM,ddim,5,5.2138,6.8519,0.004
+DDPM,ddim,10,5.6507,6.8519,0.0037
+DDPM,ddim,20,5.9782,6.8519,0.0013
+DDPM,ddim,50,6.2345,6.8519,0.001
+DDPM,ddim,100,6.3398,6.8519,0.001
+DDPM,ddim,250,6.4047,6.8519,0.0007
+DDPM,ddpm,1000,6.1636,6.8519,0.0013
+FlowMatching,euler,5,5.3391,6.8519,0.0093
+FlowMatching,euler,10,5.7408,6.8519,0.0047
+FlowMatching,euler,20,5.971,6.8519,0.0023
+FlowMatching,euler,50,6.1604,6.8519,0.0007
+FlowMatching,euler,100,6.2237,6.8519,0.0007
+FlowMatching,heun,5,5.9086,6.8519,0.0023
+FlowMatching,heun,10,6.1681,6.8519,0.001
+FlowMatching,heun,20,6.2481,6.8519,0.001
+FlowMatching,heun,50,6.2932,6.8519,0.0003

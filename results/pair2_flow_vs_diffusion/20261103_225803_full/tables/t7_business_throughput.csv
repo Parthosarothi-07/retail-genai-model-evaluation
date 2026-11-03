@@ -1,0 +1,5 @@
+method,config,images_per_minute,usable_images_per_minute,minutes_for_10k_catalogue_images,gpu_cost_aud_per_10k_usable
+DDPM,ddim-250,682.69,616.355,14.648,0.216
+FlowMatching,heun-50,1775.062,1635.423,5.634,0.082
+DDPM,ddim-10 (fast),16913.481,15182.668,0.591,0.009
+FlowMatching,euler-10 (fast),17654.475,16268.598,0.566,0.008

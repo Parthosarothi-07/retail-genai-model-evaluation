@@ -1,0 +1,6 @@
+{"method": "DDPM", "seed": 0, "params": 2489025, "train_time_s": 787.3411609999603, "train_peak_gpu_mb": 2078.502912, "epochs": 30, "steps": 14070, "bf16": true}
+{"method": "DDPM", "seed": 1, "params": 2489025, "train_time_s": 808.2420977000147, "train_peak_gpu_mb": 2088.421888, "epochs": 30, "steps": 14070, "bf16": true}
+{"method": "DDPM", "seed": 2, "params": 2489025, "train_time_s": 820.2370881999959, "train_peak_gpu_mb": 2089.524736, "epochs": 30, "steps": 14070, "bf16": true}
+{"method": "FlowMatching", "seed": 0, "params": 2489025, "train_time_s": 822.3691609000089, "train_peak_gpu_mb": 2087.944192, "epochs": 30, "steps": 14070, "bf16": true}
+{"method": "FlowMatching", "seed": 1, "params": 2489025, "train_time_s": 811.9128799000173, "train_peak_gpu_mb": 2087.944192, "epochs": 30, "steps": 14070, "bf16": true}
+{"method": "FlowMatching", "seed": 2, "params": 2489025, "train_time_s": 840.4495144999819, "train_peak_gpu_mb": 2087.944192, "epochs": 30, "steps": 14070, "bf16": true}

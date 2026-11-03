@@ -36,7 +36,7 @@ DEFAULT_CFG = {
     "layers": 2,     # FAGCN only
     "lr": 0.01,
     "weight_decay": 5e-4,
-    "epochs": 300,
+    "epochs": 1000,  # upper limit; early stopping (patience 50) ends most runs sooner
     "patience": 50,
 }
 CAMOUFLAGE_RATIOS = [0.1, 0.5, 1.0]  # extra edges added = ratio x node degree

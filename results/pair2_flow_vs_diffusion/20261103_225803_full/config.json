@@ -1,0 +1,112 @@
+{
+  "args": {
+    "methods": [
+      "DDPM",
+      "FlowMatching"
+    ],
+    "seeds": 3,
+    "epochs": 30,
+    "n_eval": 2000,
+    "device": "auto",
+    "train_subset": null,
+    "quick": false,
+    "resume": false
+  },
+  "train_cfg": {
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.0005,
+    "warmup_steps": 500,
+    "weight_decay": 0.0,
+    "ema_decay": 0.999,
+    "label_dropout": 0.1,
+    "grad_clip": 1.0,
+    "unet_channels": [
+      64,
+      128,
+      128
+    ],
+    "train_subset": null
+  },
+  "guidance": 2.0,
+  "grid": {
+    "DDPM": [
+      [
+        "ddim",
+        5
+      ],
+      [
+        "ddim",
+        10
+      ],
+      [
+        "ddim",
+        20
+      ],
+      [
+        "ddim",
+        50
+      ],
+      [
+        "ddim",
+        100
+      ],
+      [
+        "ddim",
+        250
+      ],
+      [
+        "ddpm",
+        1000
+      ]
+    ],
+    "FlowMatching": [
+      [
+        "euler",
+        5
+      ],
+      [
+        "euler",
+        10
+      ],
+      [
+        "euler",
+        20
+      ],
+      [
+        "euler",
+        50
+      ],
+      [
+        "euler",
+        100
+      ],
+      [
+        "heun",
+        5
+      ],
+      [
+        "heun",
+        10
+      ],
+      [
+        "heun",
+        20
+      ],
+      [
+        "heun",
+        50
+      ]
+    ]
+  },
+  "guidance_sweep": {
+    "DDPM": [
+      "ddim",
+      50
+    ],
+    "FlowMatching": [
+      "euler",
+      50
+    ]
+  }
+}

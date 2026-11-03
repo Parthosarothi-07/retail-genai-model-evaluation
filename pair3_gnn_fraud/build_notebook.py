@@ -72,7 +72,7 @@ these needs more memory than a 6 GB laptop GPU, so each user keeps at most 100 s
 cells.append(md("""## 2. Run the experiments
 `QUICK = True` runs a ~2-minute sanity check. Set `QUICK = False` for the full evaluation
 (4 models x 4 relations x 5 seeds + label-efficiency runs). The full run takes roughly
-1-2 hours on an RTX 3060 laptop GPU. Set `RESUME = True` to continue an interrupted run -
+1-1.5 hours on an RTX 3060 laptop GPU. Set `RESUME = True` to continue an interrupted run -
 results are saved after every single run."""))
 cells.append(code("""QUICK = False
 RESUME = False
@@ -84,6 +84,8 @@ proc = subprocess.Popen(cmd, cwd=REPO, stdout=subprocess.PIPE, stderr=subprocess
 for line in proc.stdout:
     print(line, end="")
 proc.wait()
+if proc.returncode != 0:
+    raise RuntimeError("Experiment run failed - see the output above")
 RUN = latest_run_dir("pair3_gnn_fraud")
 print("Results folder:", RUN)"""))
 

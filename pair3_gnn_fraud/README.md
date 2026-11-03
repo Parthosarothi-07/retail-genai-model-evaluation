@@ -28,7 +28,7 @@ From the repo root:
 
 ```bash
 python -m pair3_gnn_fraud.run_experiments --quick   # about 2 min sanity check
-python -m pair3_gnn_fraud.run_experiments           # full evaluation, about 1-2 h on an RTX 3060 laptop GPU
+python -m pair3_gnn_fraud.run_experiments           # full evaluation, about 1-1.5 h on an RTX 3060 laptop GPU
 python -m pair3_gnn_fraud.analyze                   # tables + figures for the latest run
 ```
 
@@ -43,7 +43,7 @@ Results are written to `results/pair3_gnn_fraud/<timestamp>/`:
 - **Data:** Amazon fraud graph (Dou et al., CARE-GNN, CIKM 2020): 11,944 users, 25 features, 9.5% fraud among the 8,639 labelled users. The first 3,305 users are unlabelled and kept only as graph context, as in CARE-GNN, PC-GNN and BWGNN.
 - **Relations:** U-P-U (same product), U-S-U (same star rating within a week), U-V-U (similar review text), and Homo (union of all three).
 - **Splits:** stratified. The test set is a fixed 40% of labelled users. Training uses 40% (main) or 1%, 5% and 10% (label efficiency). Validation is 20%.
-- **Training:** Adam (lr 0.01, weight decay 5e-4), class-weighted cross-entropy, up to 300 epochs, early stopping on validation AUC-ROC (patience 50). Decision threshold chosen on validation macro-F1.
+- **Training:** Adam (lr 0.01, weight decay 5e-4), class-weighted cross-entropy, up to 1,000 epochs, early stopping on validation AUC-ROC (patience 50). A first run with a 300-epoch limit showed GAT had not converged (best epoch 292-300), so the limit was raised. Decision threshold chosen on validation macro-F1.
 - **Seeds:** 5 per configuration. The paired t-test is the main significance test (Wilcoxon cannot go below p = 0.0625 with 5 pairs).
 - **Dense relations:** Homo and U-S-U are capped at 100 sampled neighbours per user, because full-batch attention on 7–9M edges exceeds 6 GB of GPU memory. This is reported as a scalability limitation.
 

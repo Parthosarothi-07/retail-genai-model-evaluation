@@ -1,0 +1,5 @@
+{
+  "evaluator_test_accuracy": 0.925,
+  "fid_real_vs_real": 1.168760256455737,
+  "mem_nn_median_test_vs_train": 6.85186767578125
+}

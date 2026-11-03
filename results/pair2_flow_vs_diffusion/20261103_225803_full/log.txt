@@ -1,0 +1,250 @@
+Run folder: C:\Users\Partho\Documents\GitHub\retail-genai-model-evaluation\results\pair2_flow_vs_diffusion\20261103_225803_full
+Device: cuda
+Evaluator test accuracy 0.9250; real-vs-real FID 1.169
+Training DDPM seed 0
+  DDPM seed 0 epoch 1/30 loss=0.1576 (25.7s)
+  DDPM seed 0 epoch 2/30 loss=0.0519 (23.5s)
+  DDPM seed 0 epoch 3/30 loss=0.0467 (23.7s)
+  DDPM seed 0 epoch 4/30 loss=0.0440 (23.6s)
+  DDPM seed 0 epoch 5/30 loss=0.0431 (23.7s)
+  DDPM seed 0 epoch 6/30 loss=0.0416 (23.7s)
+  DDPM seed 0 epoch 7/30 loss=0.0407 (23.8s)
+  DDPM seed 0 epoch 8/30 loss=0.0404 (24.1s)
+  DDPM seed 0 epoch 9/30 loss=0.0396 (24.1s)
+  DDPM seed 0 epoch 10/30 loss=0.0395 (24.2s) quick-FID=61.25
+  DDPM seed 0 epoch 11/30 loss=0.0388 (24.8s)
+  DDPM seed 0 epoch 12/30 loss=0.0387 (25.1s)
+  DDPM seed 0 epoch 13/30 loss=0.0384 (24.6s)
+  DDPM seed 0 epoch 14/30 loss=0.0382 (24.6s)
+  DDPM seed 0 epoch 15/30 loss=0.0378 (24.6s)
+  DDPM seed 0 epoch 16/30 loss=0.0372 (24.6s)
+  DDPM seed 0 epoch 17/30 loss=0.0375 (24.6s)
+  DDPM seed 0 epoch 18/30 loss=0.0375 (24.6s)
+  DDPM seed 0 epoch 19/30 loss=0.0369 (24.9s)
+  DDPM seed 0 epoch 20/30 loss=0.0372 (24.7s) quick-FID=67.50
+  DDPM seed 0 epoch 21/30 loss=0.0369 (24.7s)
+  DDPM seed 0 epoch 22/30 loss=0.0362 (24.8s)
+  DDPM seed 0 epoch 23/30 loss=0.0355 (24.7s)
+  DDPM seed 0 epoch 24/30 loss=0.0357 (24.8s)
+  DDPM seed 0 epoch 25/30 loss=0.0361 (24.8s)
+  DDPM seed 0 epoch 26/30 loss=0.0359 (25.0s)
+  DDPM seed 0 epoch 27/30 loss=0.0353 (25.0s)
+  DDPM seed 0 epoch 28/30 loss=0.0358 (25.0s)
+  DDPM seed 0 epoch 29/30 loss=0.0354 (24.9s)
+  DDPM seed 0 epoch 30/30 loss=0.0355 (24.8s) quick-FID=64.98
+Training DDPM seed 1
+  DDPM seed 1 epoch 1/30 loss=0.1576 (24.7s)
+  DDPM seed 1 epoch 2/30 loss=0.0528 (24.9s)
+  DDPM seed 1 epoch 3/30 loss=0.0465 (24.9s)
+  DDPM seed 1 epoch 4/30 loss=0.0437 (24.9s)
+  DDPM seed 1 epoch 5/30 loss=0.0429 (24.9s)
+  DDPM seed 1 epoch 6/30 loss=0.0419 (24.9s)
+  DDPM seed 1 epoch 7/30 loss=0.0409 (24.9s)
+  DDPM seed 1 epoch 8/30 loss=0.0403 (24.9s)
+  DDPM seed 1 epoch 9/30 loss=0.0394 (24.9s)
+  DDPM seed 1 epoch 10/30 loss=0.0391 (24.9s) quick-FID=66.55
+  DDPM seed 1 epoch 11/30 loss=0.0387 (24.6s)
+  DDPM seed 1 epoch 12/30 loss=0.0381 (25.1s)
+  DDPM seed 1 epoch 13/30 loss=0.0381 (24.9s)
+  DDPM seed 1 epoch 14/30 loss=0.0374 (25.1s)
+  DDPM seed 1 epoch 15/30 loss=0.0369 (25.3s)
+  DDPM seed 1 epoch 16/30 loss=0.0375 (25.2s)
+  DDPM seed 1 epoch 17/30 loss=0.0375 (25.7s)
+  DDPM seed 1 epoch 18/30 loss=0.0375 (25.6s)
+  DDPM seed 1 epoch 19/30 loss=0.0364 (25.6s)
+  DDPM seed 1 epoch 20/30 loss=0.0362 (25.4s) quick-FID=71.36
+  DDPM seed 1 epoch 21/30 loss=0.0363 (25.4s)
+  DDPM seed 1 epoch 22/30 loss=0.0362 (25.5s)
+  DDPM seed 1 epoch 23/30 loss=0.0359 (25.3s)
+  DDPM seed 1 epoch 24/30 loss=0.0357 (25.3s)
+  DDPM seed 1 epoch 25/30 loss=0.0358 (25.8s)
+  DDPM seed 1 epoch 26/30 loss=0.0358 (25.4s)
+  DDPM seed 1 epoch 27/30 loss=0.0357 (25.4s)
+  DDPM seed 1 epoch 28/30 loss=0.0356 (25.4s)
+  DDPM seed 1 epoch 29/30 loss=0.0358 (25.5s)
+  DDPM seed 1 epoch 30/30 loss=0.0350 (25.4s) quick-FID=65.41
+Training DDPM seed 2
+  DDPM seed 2 epoch 1/30 loss=0.1565 (25.3s)
+  DDPM seed 2 epoch 2/30 loss=0.0520 (25.3s)
+  DDPM seed 2 epoch 3/30 loss=0.0466 (25.3s)
+  DDPM seed 2 epoch 4/30 loss=0.0439 (25.2s)
+  DDPM seed 2 epoch 5/30 loss=0.0431 (25.2s)
+  DDPM seed 2 epoch 6/30 loss=0.0421 (25.3s)
+  DDPM seed 2 epoch 7/30 loss=0.0411 (25.6s)
+  DDPM seed 2 epoch 8/30 loss=0.0404 (25.6s)
+  DDPM seed 2 epoch 9/30 loss=0.0394 (25.6s)
+  DDPM seed 2 epoch 10/30 loss=0.0398 (25.6s) quick-FID=61.65
+  DDPM seed 2 epoch 11/30 loss=0.0386 (25.5s)
+  DDPM seed 2 epoch 12/30 loss=0.0388 (25.7s)
+  DDPM seed 2 epoch 13/30 loss=0.0385 (25.7s)
+  DDPM seed 2 epoch 14/30 loss=0.0378 (25.7s)
+  DDPM seed 2 epoch 15/30 loss=0.0372 (25.8s)
+  DDPM seed 2 epoch 16/30 loss=0.0379 (25.5s)
+  DDPM seed 2 epoch 17/30 loss=0.0376 (25.4s)
+  DDPM seed 2 epoch 18/30 loss=0.0373 (25.3s)
+  DDPM seed 2 epoch 19/30 loss=0.0368 (25.0s)
+  DDPM seed 2 epoch 20/30 loss=0.0369 (25.5s) quick-FID=67.48
+  DDPM seed 2 epoch 21/30 loss=0.0367 (25.9s)
+  DDPM seed 2 epoch 22/30 loss=0.0362 (25.9s)
+  DDPM seed 2 epoch 23/30 loss=0.0362 (25.7s)
+  DDPM seed 2 epoch 24/30 loss=0.0360 (25.7s)
+  DDPM seed 2 epoch 25/30 loss=0.0357 (26.0s)
+  DDPM seed 2 epoch 26/30 loss=0.0355 (25.7s)
+  DDPM seed 2 epoch 27/30 loss=0.0353 (25.5s)
+  DDPM seed 2 epoch 28/30 loss=0.0354 (25.8s)
+  DDPM seed 2 epoch 29/30 loss=0.0352 (25.8s)
+  DDPM seed 2 epoch 30/30 loss=0.0357 (25.7s) quick-FID=64.48
+Training FlowMatching seed 0
+  FlowMatching seed 0 epoch 1/30 loss=0.4699 (25.2s)
+  FlowMatching seed 0 epoch 2/30 loss=0.2649 (25.5s)
+  FlowMatching seed 0 epoch 3/30 loss=0.2448 (25.7s)
+  FlowMatching seed 0 epoch 4/30 loss=0.2365 (25.7s)
+  FlowMatching seed 0 epoch 5/30 loss=0.2305 (25.7s)
+  FlowMatching seed 0 epoch 6/30 loss=0.2266 (25.4s)
+  FlowMatching seed 0 epoch 7/30 loss=0.2241 (25.8s)
+  FlowMatching seed 0 epoch 8/30 loss=0.2213 (25.6s)
+  FlowMatching seed 0 epoch 9/30 loss=0.2183 (25.7s)
+  FlowMatching seed 0 epoch 10/30 loss=0.2187 (25.6s) quick-FID=60.09
+  FlowMatching seed 0 epoch 11/30 loss=0.2168 (25.5s)
+  FlowMatching seed 0 epoch 12/30 loss=0.2164 (25.3s)
+  FlowMatching seed 0 epoch 13/30 loss=0.2142 (25.3s)
+  FlowMatching seed 0 epoch 14/30 loss=0.2124 (25.4s)
+  FlowMatching seed 0 epoch 15/30 loss=0.2117 (25.8s)
+  FlowMatching seed 0 epoch 16/30 loss=0.2110 (25.8s)
+  FlowMatching seed 0 epoch 17/30 loss=0.2101 (25.6s)
+  FlowMatching seed 0 epoch 18/30 loss=0.2092 (25.9s)
+  FlowMatching seed 0 epoch 19/30 loss=0.2087 (25.7s)
+  FlowMatching seed 0 epoch 20/30 loss=0.2073 (25.6s) quick-FID=61.35
+  FlowMatching seed 0 epoch 21/30 loss=0.2061 (25.7s)
+  FlowMatching seed 0 epoch 22/30 loss=0.2052 (25.9s)
+  FlowMatching seed 0 epoch 23/30 loss=0.2054 (25.9s)
+  FlowMatching seed 0 epoch 24/30 loss=0.2052 (26.1s)
+  FlowMatching seed 0 epoch 25/30 loss=0.2044 (25.7s)
+  FlowMatching seed 0 epoch 26/30 loss=0.2029 (25.1s)
+  FlowMatching seed 0 epoch 27/30 loss=0.2024 (25.6s)
+  FlowMatching seed 0 epoch 28/30 loss=0.2029 (25.6s)
+  FlowMatching seed 0 epoch 29/30 loss=0.2033 (25.7s)
+  FlowMatching seed 0 epoch 30/30 loss=0.2025 (25.6s) quick-FID=56.58
+Training FlowMatching seed 1
+  FlowMatching seed 1 epoch 1/30 loss=0.4676 (25.8s)
+  FlowMatching seed 1 epoch 2/30 loss=0.2642 (25.9s)
+  FlowMatching seed 1 epoch 3/30 loss=0.2458 (25.4s)
+  FlowMatching seed 1 epoch 4/30 loss=0.2369 (25.1s)
+  FlowMatching seed 1 epoch 5/30 loss=0.2311 (25.2s)
+  FlowMatching seed 1 epoch 6/30 loss=0.2270 (25.3s)
+  FlowMatching seed 1 epoch 7/30 loss=0.2248 (25.5s)
+  FlowMatching seed 1 epoch 8/30 loss=0.2234 (25.5s)
+  FlowMatching seed 1 epoch 9/30 loss=0.2214 (25.4s)
+  FlowMatching seed 1 epoch 10/30 loss=0.2185 (25.3s) quick-FID=59.70
+  FlowMatching seed 1 epoch 11/30 loss=0.2167 (24.9s)
+  FlowMatching seed 1 epoch 12/30 loss=0.2152 (25.3s)
+  FlowMatching seed 1 epoch 13/30 loss=0.2144 (25.2s)
+  FlowMatching seed 1 epoch 14/30 loss=0.2137 (25.2s)
+  FlowMatching seed 1 epoch 15/30 loss=0.2122 (25.2s)
+  FlowMatching seed 1 epoch 16/30 loss=0.2117 (25.3s)
+  FlowMatching seed 1 epoch 17/30 loss=0.2102 (25.2s)
+  FlowMatching seed 1 epoch 18/30 loss=0.2095 (25.3s)
+  FlowMatching seed 1 epoch 19/30 loss=0.2083 (25.3s)
+  FlowMatching seed 1 epoch 20/30 loss=0.2076 (25.3s) quick-FID=59.66
+  FlowMatching seed 1 epoch 21/30 loss=0.2066 (25.2s)
+  FlowMatching seed 1 epoch 22/30 loss=0.2063 (25.2s)
+  FlowMatching seed 1 epoch 23/30 loss=0.2057 (25.2s)
+  FlowMatching seed 1 epoch 24/30 loss=0.2040 (25.2s)
+  FlowMatching seed 1 epoch 25/30 loss=0.2044 (25.2s)
+  FlowMatching seed 1 epoch 26/30 loss=0.2041 (25.2s)
+  FlowMatching seed 1 epoch 27/30 loss=0.2033 (25.3s)
+  FlowMatching seed 1 epoch 28/30 loss=0.2037 (25.3s)
+  FlowMatching seed 1 epoch 29/30 loss=0.2030 (25.2s)
+  FlowMatching seed 1 epoch 30/30 loss=0.2034 (25.3s) quick-FID=51.41
+Training FlowMatching seed 2
+  FlowMatching seed 2 epoch 1/30 loss=0.4870 (24.8s)
+  FlowMatching seed 2 epoch 2/30 loss=0.2644 (25.1s)
+  FlowMatching seed 2 epoch 3/30 loss=0.2463 (25.1s)
+  FlowMatching seed 2 epoch 4/30 loss=0.2371 (25.2s)
+  FlowMatching seed 2 epoch 5/30 loss=0.2318 (25.4s)
+  FlowMatching seed 2 epoch 6/30 loss=0.2278 (25.1s)
+  FlowMatching seed 2 epoch 7/30 loss=0.2248 (25.1s)
+  FlowMatching seed 2 epoch 8/30 loss=0.2212 (25.2s)
+  FlowMatching seed 2 epoch 9/30 loss=0.2202 (25.1s)
+  FlowMatching seed 2 epoch 10/30 loss=0.2177 (25.1s) quick-FID=67.34
+  FlowMatching seed 2 epoch 11/30 loss=0.2169 (24.7s)
+  FlowMatching seed 2 epoch 12/30 loss=0.2153 (25.0s)
+  FlowMatching seed 2 epoch 13/30 loss=0.2143 (25.2s)
+  FlowMatching seed 2 epoch 14/30 loss=0.2129 (25.0s)
+  FlowMatching seed 2 epoch 15/30 loss=0.2121 (29.2s)
+  FlowMatching seed 2 epoch 16/30 loss=0.2099 (26.7s)
+  FlowMatching seed 2 epoch 17/30 loss=0.2105 (25.5s)
+  FlowMatching seed 2 epoch 18/30 loss=0.2093 (25.2s)
+  FlowMatching seed 2 epoch 19/30 loss=0.2079 (25.2s)
+  FlowMatching seed 2 epoch 20/30 loss=0.2070 (25.5s) quick-FID=62.63
+  FlowMatching seed 2 epoch 21/30 loss=0.2061 (27.8s)
+  FlowMatching seed 2 epoch 22/30 loss=0.2062 (27.2s)
+  FlowMatching seed 2 epoch 23/30 loss=0.2051 (27.3s)
+  FlowMatching seed 2 epoch 24/30 loss=0.2043 (28.4s)
+  FlowMatching seed 2 epoch 25/30 loss=0.2039 (28.5s)
+  FlowMatching seed 2 epoch 26/30 loss=0.2032 (27.7s)
+  FlowMatching seed 2 epoch 27/30 loss=0.2026 (27.4s)
+  FlowMatching seed 2 epoch 28/30 loss=0.2017 (27.5s)
+  FlowMatching seed 2 epoch 29/30 loss=0.2023 (27.3s)
+  FlowMatching seed 2 epoch 30/30 loss=0.2032 (27.3s) quick-FID=58.36
+  DDPM seed 0 ddim-5 w=2.0: FID=170.000 prec=0.893 rec=0.305 class_acc=0.960 1.87 ms/img
+  DDPM seed 0 ddim-10 w=2.0: FID=109.668 prec=0.932 rec=0.622 class_acc=0.973 3.76 ms/img
+  DDPM seed 0 ddim-20 w=2.0: FID=85.209 prec=0.935 rec=0.742 class_acc=0.974 7.47 ms/img
+  DDPM seed 0 ddim-50 w=2.0: FID=63.799 prec=0.938 rec=0.812 class_acc=0.975 18.65 ms/img
+  DDPM seed 0 ddim-100 w=2.0: FID=54.485 prec=0.939 rec=0.825 class_acc=0.977 35.04 ms/img
+  DDPM seed 0 ddim-250 w=2.0: FID=47.175 prec=0.945 rec=0.832 class_acc=0.981 92.69 ms/img
+  DDPM seed 0 ddpm-1000 w=2.0: FID=58.848 prec=0.963 rec=0.796 class_acc=0.986 354.37 ms/img
+  DDPM seed 0 ddim-50 w=1.0: FID=26.163 prec=0.925 rec=0.911 class_acc=0.857 8.68 ms/img
+  DDPM seed 0 ddim-50 w=4.0: FID=150.641 prec=0.906 rec=0.603 class_acc=0.998 17.20 ms/img
+  DDPM seed 1 ddim-5 w=2.0: FID=166.611 prec=0.898 rec=0.269 class_acc=0.949 1.75 ms/img
+  DDPM seed 1 ddim-10 w=2.0: FID=112.213 prec=0.927 rec=0.617 class_acc=0.966 3.47 ms/img
+  DDPM seed 1 ddim-20 w=2.0: FID=84.322 prec=0.933 rec=0.760 class_acc=0.967 6.95 ms/img
+  DDPM seed 1 ddim-50 w=2.0: FID=63.222 prec=0.936 rec=0.828 class_acc=0.974 17.23 ms/img
+  DDPM seed 1 ddim-100 w=2.0: FID=52.863 prec=0.940 rec=0.848 class_acc=0.975 34.59 ms/img
+  DDPM seed 1 ddim-250 w=2.0: FID=45.377 prec=0.944 rec=0.851 class_acc=0.976 85.80 ms/img
+  DDPM seed 1 ddpm-1000 w=2.0: FID=52.604 prec=0.963 rec=0.783 class_acc=0.981 330.31 ms/img
+  DDPM seed 1 ddim-50 w=1.0: FID=25.552 prec=0.925 rec=0.893 class_acc=0.848 8.56 ms/img
+  DDPM seed 1 ddim-50 w=4.0: FID=147.691 prec=0.908 rec=0.603 class_acc=0.996 17.07 ms/img
+  DDPM seed 2 ddim-5 w=2.0: FID=172.128 prec=0.897 rec=0.294 class_acc=0.967 1.72 ms/img
+  DDPM seed 2 ddim-10 w=2.0: FID=114.038 prec=0.923 rec=0.604 class_acc=0.975 3.42 ms/img
+  DDPM seed 2 ddim-20 w=2.0: FID=85.278 prec=0.929 rec=0.734 class_acc=0.977 6.86 ms/img
+  DDPM seed 2 ddim-50 w=2.0: FID=64.806 prec=0.938 rec=0.795 class_acc=0.978 17.03 ms/img
+  DDPM seed 2 ddim-100 w=2.0: FID=54.238 prec=0.943 rec=0.817 class_acc=0.979 34.02 ms/img
+  DDPM seed 2 ddim-250 w=2.0: FID=46.712 prec=0.947 rec=0.822 class_acc=0.980 85.17 ms/img
+  DDPM seed 2 ddpm-1000 w=2.0: FID=61.141 prec=0.960 rec=0.806 class_acc=0.984 330.82 ms/img
+  DDPM seed 2 ddim-50 w=1.0: FID=28.023 prec=0.933 rec=0.902 class_acc=0.866 8.49 ms/img
+  DDPM seed 2 ddim-50 w=4.0: FID=149.667 prec=0.916 rec=0.539 class_acc=0.997 17.01 ms/img
+  FlowMatching seed 0 euler-5 w=2.0: FID=152.452 prec=0.944 rec=0.454 class_acc=0.982 1.71 ms/img
+  FlowMatching seed 0 euler-10 w=2.0: FID=99.458 prec=0.955 rec=0.665 class_acc=0.982 3.39 ms/img
+  FlowMatching seed 0 euler-20 w=2.0: FID=75.432 prec=0.949 rec=0.744 class_acc=0.987 6.78 ms/img
+  FlowMatching seed 0 euler-50 w=2.0: FID=56.973 prec=0.958 rec=0.781 class_acc=0.988 17.07 ms/img
+  FlowMatching seed 0 euler-100 w=2.0: FID=49.987 prec=0.960 rec=0.793 class_acc=0.989 34.07 ms/img
+  FlowMatching seed 0 heun-5 w=2.0: FID=94.485 prec=0.938 rec=0.711 class_acc=0.982 3.06 ms/img
+  FlowMatching seed 0 heun-10 w=2.0: FID=66.160 prec=0.945 rec=0.788 class_acc=0.981 6.49 ms/img
+  FlowMatching seed 0 heun-20 w=2.0: FID=56.246 prec=0.947 rec=0.800 class_acc=0.984 13.36 ms/img
+  FlowMatching seed 0 heun-50 w=2.0: FID=47.965 prec=0.956 rec=0.805 class_acc=0.986 33.66 ms/img
+  FlowMatching seed 0 euler-50 w=1.0: FID=11.295 prec=0.951 rec=0.899 class_acc=0.891 8.59 ms/img
+  FlowMatching seed 0 euler-50 w=4.0: FID=151.772 prec=0.929 rec=0.487 class_acc=1.000 17.02 ms/img
+  FlowMatching seed 1 euler-5 w=2.0: FID=138.048 prec=0.947 rec=0.458 class_acc=0.981 1.71 ms/img
+  FlowMatching seed 1 euler-10 w=2.0: FID=91.106 prec=0.951 rec=0.660 class_acc=0.983 3.40 ms/img
+  FlowMatching seed 1 euler-20 w=2.0: FID=68.721 prec=0.956 rec=0.729 class_acc=0.984 6.81 ms/img
+  FlowMatching seed 1 euler-50 w=2.0: FID=51.331 prec=0.962 rec=0.771 class_acc=0.985 17.03 ms/img
+  FlowMatching seed 1 euler-100 w=2.0: FID=44.756 prec=0.964 rec=0.776 class_acc=0.986 34.05 ms/img
+  FlowMatching seed 1 heun-5 w=2.0: FID=84.565 prec=0.940 rec=0.719 class_acc=0.979 3.06 ms/img
+  FlowMatching seed 1 heun-10 w=2.0: FID=60.273 prec=0.949 rec=0.779 class_acc=0.980 6.50 ms/img
+  FlowMatching seed 1 heun-20 w=2.0: FID=50.920 prec=0.955 rec=0.795 class_acc=0.982 13.35 ms/img
+  FlowMatching seed 1 heun-50 w=2.0: FID=42.808 prec=0.962 rec=0.794 class_acc=0.985 33.87 ms/img
+  FlowMatching seed 1 euler-50 w=1.0: FID=13.158 prec=0.947 rec=0.895 class_acc=0.879 8.54 ms/img
+  FlowMatching seed 1 euler-50 w=4.0: FID=139.749 prec=0.939 rec=0.530 class_acc=1.000 17.05 ms/img
+  FlowMatching seed 2 euler-5 w=2.0: FID=149.812 prec=0.934 rec=0.456 class_acc=0.984 1.73 ms/img
+  FlowMatching seed 2 euler-10 w=2.0: FID=100.885 prec=0.951 rec=0.641 class_acc=0.984 3.40 ms/img
+  FlowMatching seed 2 euler-20 w=2.0: FID=78.768 prec=0.943 rec=0.728 class_acc=0.984 6.81 ms/img
+  FlowMatching seed 2 euler-50 w=2.0: FID=59.411 prec=0.950 rec=0.764 class_acc=0.987 17.09 ms/img
+  FlowMatching seed 2 euler-100 w=2.0: FID=51.955 prec=0.954 rec=0.768 class_acc=0.989 34.52 ms/img
+  FlowMatching seed 2 heun-5 w=2.0: FID=97.504 prec=0.933 rec=0.712 class_acc=0.980 3.11 ms/img
+  FlowMatching seed 2 heun-10 w=2.0: FID=69.544 prec=0.934 rec=0.762 class_acc=0.981 6.54 ms/img
+  FlowMatching seed 2 heun-20 w=2.0: FID=59.971 prec=0.943 rec=0.779 class_acc=0.985 13.31 ms/img
+  FlowMatching seed 2 heun-50 w=2.0: FID=49.981 prec=0.952 rec=0.778 class_acc=0.989 33.88 ms/img
+  FlowMatching seed 2 euler-50 w=1.0: FID=13.159 prec=0.947 rec=0.906 class_acc=0.889 8.61 ms/img
+  FlowMatching seed 2 euler-50 w=4.0: FID=157.994 prec=0.927 rec=0.474 class_acc=0.998 17.06 ms/img
+Done.
