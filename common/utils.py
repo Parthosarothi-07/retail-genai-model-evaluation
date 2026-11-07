@@ -83,11 +83,12 @@ def make_run_dir(pair: str, tag: str | None = None) -> Path:
     return path
 
 
-def latest_run_dir(pair: str) -> Path | None:
+def latest_run_dir(pair: str, tag: str | None = None) -> Path | None:
+    """Newest run folder for a pair; with tag, only folders named <stamp>_<tag>."""
     base = RESULTS_DIR / pair
     if not base.exists():
         return None
-    runs = sorted(p for p in base.iterdir() if p.is_dir())
+    runs = sorted(p for p in base.iterdir() if p.is_dir() and (tag is None or p.name.endswith("_" + tag)))
     return runs[-1] if runs else None
 
 

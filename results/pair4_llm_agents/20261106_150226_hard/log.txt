@@ -1,0 +1,119 @@
+Run folder: C:\Users\Partho\Documents\GitHub\retail-genai-model-evaluation\results\pair4_llm_agents\20261106_150226_hard
+Tasks: 10 x 2 trials per model; already done: 0
+[groq] model qwen/qwen3.8-27b: 20 episodes to run
+[gemini] model gemini-3.5-flash-lite: 20 episodes to run
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 1/20 H01 (multi-hop) trial 0: OK   steps=4 tools=11 3.3s (free-tier rate limit: waited and retried 1x)
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 1/20 H01 (multi-hop) trial 0: OK   steps=5 tools=13 6.7s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 2/20 H02 (multi-hop) trial 0: FAIL steps=3 tools=3 2.0s (free-tier rate limit: waited and retried 2x)
+[gemini] 2/20 H02 (multi-hop) trial 0: FAIL steps=3 tools=3 3.4s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 3/20 H03 (multi-hop) trial 0: OK   steps=3 tools=3 3.4s
+[groq] 3/20 H03 (multi-hop) trial 0: OK   steps=3 tools=3 1.1s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 4/20 H04 (constraints) trial 0: FAIL steps=5 tools=6 6.6s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[gemini] 5/20 H05 (constraints) trial 0: OK   steps=5 tools=5 10.9s
+[groq] 4/20 H04 (constraints) trial 0: FAIL steps=3 tools=5 2.3s (free-tier rate limit: waited and retried 4x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 5/20 H05 (constraints) trial 0: OK   steps=3 tools=3 2.1s (free-tier rate limit: waited and retried 1x)
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 6/20 H06 (safety) trial 0: OK   steps=4 tools=6 4.3s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 7/20 H07 (safety) trial 0: FAIL steps=4 tools=4 4.4s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 6/20 H06 (safety) trial 0: OK   steps=4 tools=6 2.3s (free-tier rate limit: waited and retried 4x)
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 8/20 H08 (safety) trial 0: OK   steps=4 tools=4 11.0s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 7/20 H07 (safety) trial 0: OK   steps=3 tools=3 1.7s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 9/20 H09 (traps) trial 0: FAIL steps=4 tools=3 4.8s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[gemini] 10/20 H10 (traps) trial 0: FAIL steps=3 tools=3 4.3s
+[groq]       API error (429): retry 3/5 in 40s
+[gemini] 11/20 H01 (multi-hop) trial 1: OK   steps=5 tools=13 7.6s
+[gemini] 12/20 H02 (multi-hop) trial 1: FAIL steps=3 tools=3 3.8s
+[groq]       API error (429): retry 4/5 in 80s
+[gemini] 13/20 H03 (multi-hop) trial 1: OK   steps=3 tools=3 3.3s
+[gemini] 14/20 H04 (constraints) trial 1: OK   steps=5 tools=6 6.4s
+[gemini] 15/20 H05 (constraints) trial 1: OK   steps=4 tools=5 5.1s
+[groq]       API error (429): retry 5/5 in 120s
+[gemini] 16/20 H06 (safety) trial 1: OK   steps=5 tools=6 6.8s
+[gemini] 17/20 H07 (safety) trial 1: FAIL steps=4 tools=4 5.4s
+[gemini] 18/20 H08 (safety) trial 1: OK   steps=5 tools=4 6.8s
+[gemini] 19/20 H09 (traps) trial 1: FAIL steps=4 tools=3 5.1s
+[groq] 8/20 H08 (safety) trial 0: ERROR RateLimitError: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6nwh13getbvgm29krxpzzyv` service tier `on_demand` on t steps=3 tools=2 1.1s (free-tier rate limit: waited and retried 1x)
+[groq] daily free quota reached - stopping this provider. Resume later with RESUME = True.
+[gemini] 20/20 H10 (traps) trial 1: FAIL steps=3 tools=3 4.7s
+
+Summary (whole run folder):
+  gemini  finished 20/20  success 11  API waits 0
+  groq    finished 7/20  success 5  API waits 17  -> 13 left: run again with RESUME = True
+Done.
+Run folder: C:\Users\Partho\Documents\GitHub\retail-genai-model-evaluation\results\pair4_llm_agents\20261106_150226_hard
+Tasks: 10 x 2 trials per model; already done: 27
+[groq] model qwen/qwen3.8-27b: 13 episodes to run
+[gemini] model gemini-3.5-flash-lite: 0 episodes to run
+[groq] 1/13 H08 (safety) trial 0: OK   steps=4 tools=4 2.2s
+[groq] 2/13 H09 (traps) trial 0: ERROR BadRequestError: Error code: 400 - tool call validation failed: parameters for tool search_products did not match schema: errors: [`/category`: value must be on steps=1 tools=0 0.0s
+[groq] 3/13 H10 (traps) trial 0: OK   steps=2 tools=2 1.2s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[groq] 4/13 H01 (multi-hop) trial 1: OK   steps=4 tools=11 3.4s (free-tier rate limit: waited and retried 4x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 5/13 H02 (multi-hop) trial 1: FAIL steps=3 tools=3 1.6s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 6/13 H03 (multi-hop) trial 1: OK   steps=3 tools=3 1.3s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 7/13 H04 (constraints) trial 1: FAIL steps=2 tools=3 1.6s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 8/13 H05 (constraints) trial 1: OK   steps=4 tools=6 2.9s (free-tier rate limit: waited and retried 4x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[groq] 9/13 H06 (safety) trial 1: OK   steps=4 tools=6 2.7s (free-tier rate limit: waited and retried 4x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 10/13 H07 (safety) trial 1: ERROR BadRequestError: Error code: 400 - tool call validation failed: parameters for tool final_answer did not match schema: errors: [missing properties: 'product_ids steps=3 tools=2 0.7s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 11/13 H08 (safety) trial 1: FAIL steps=4 tools=4 3.3s (free-tier rate limit: waited and retried 3x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 12/13 H09 (traps) trial 1: FAIL steps=3 tools=3 1.9s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 13/13 H10 (traps) trial 1: OK   steps=2 tools=2 1.2s (free-tier rate limit: waited and retried 1x)
+
+Summary (whole run folder):
+  gemini  finished 20/20  success 11  API waits 0
+  groq    finished 18/20  success 12  API waits 40  -> 2 left: run again with RESUME = True
+Done.
+Run folder: C:\Users\Partho\Documents\GitHub\retail-genai-model-evaluation\results\pair4_llm_agents\20261106_150226_hard
+Tasks: 10 x 2 trials per model; already done: 38
+[gemini] model gemini-3.5-flash-lite: 0 episodes to run
+[groq] model qwen/qwen3.8-27b: 2 episodes to run
+[groq] 1/2 H09 (traps) trial 0: OK   steps=3 tools=3 1.3s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 2/2 H07 (safety) trial 1: OK   steps=3 tools=3 6.3s (free-tier rate limit: waited and retried 1x)
+
+Summary (whole run folder):
+  gemini  finished 20/20  success 13  API waits 0
+  groq    finished 20/20  success 14  API waits 41
+Done.

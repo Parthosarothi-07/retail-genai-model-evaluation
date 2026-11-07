@@ -1,0 +1,8 @@
+,clip_t,clip_t,clip_t,dino,dino,dino,dino
+method,base,dreambooth,ip_0.6,base,dreambooth,ip_0.6,real_vs_real
+subject,,,,,,,
+backpack,0.32,0.301,0.283,0.34,0.585,0.562,0.598
+colorful_sneaker,0.311,0.306,0.268,0.384,0.686,0.629,0.672
+fancy_boot,0.315,0.305,0.265,0.329,0.607,0.48,0.687
+pink_sunglasses,0.312,0.293,0.274,0.432,0.684,0.693,0.669
+shiny_sneaker,0.311,0.292,0.257,0.394,0.701,0.688,0.751

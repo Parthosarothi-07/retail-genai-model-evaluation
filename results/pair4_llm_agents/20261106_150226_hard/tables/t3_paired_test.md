@@ -1,0 +1,3 @@
+|   matched_episodes |   both_succeed |   only_gemini |   only_groq |   both_fail |   mcnemar_exact_p |   tasks_gemini_better |   tasks_groq_better |   tasks_tied |
+|-------------------:|---------------:|--------------:|------------:|------------:|------------------:|----------------------:|--------------------:|-------------:|
+|                 20 |             11 |             2 |           3 |           4 |                 1 |                     2 |                   2 |            6 |

@@ -1,0 +1,100 @@
+{
+  "args": {
+    "out_dir": "/content/drive/MyDrive/retail-genai/results/pair1_image_editing/full",
+    "subjects": [
+      "backpack",
+      "colorful_sneaker",
+      "fancy_boot",
+      "pink_sunglasses",
+      "shiny_sneaker"
+    ],
+    "seeds": 4,
+    "sweep_seeds": 2,
+    "train_steps": 500,
+    "quick": false
+  },
+  "train_cfg": {
+    "steps": 500,
+    "lr": 0.0001,
+    "rank": 16,
+    "batch_size": 1,
+    "resolution": 512,
+    "seed": 0
+  },
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "ip_adapter": [
+    "h94/IP-Adapter",
+    "models",
+    "ip-adapter_sd15.bin"
+  ],
+  "generation": {
+    "num_inference_steps": 25,
+    "guidance_scale": 7.5
+  },
+  "negative_prompt": "lowres, blurry, deformed, distorted, watermark, text",
+  "prompts": [
+    "a {} on a white marble table, studio product photo",
+    "a {} on a shop shelf in a clothing store",
+    "a {} on a cobblestone street",
+    "a {} on the beach",
+    "a {} in the snow",
+    "a {} on top of a wooden floor",
+    "a {} with a city in the background",
+    "a {} on top of pink fabric",
+    "a {} floating on top of water",
+    "a red {}"
+  ],
+  "subjects": {
+    "backpack": "backpack",
+    "colorful_sneaker": "sneaker",
+    "fancy_boot": "boot",
+    "pink_sunglasses": "sunglasses",
+    "shiny_sneaker": "sneaker"
+  },
+  "plan": [
+    [
+      "base",
+      [
+        0,
+        1
+      ],
+      null
+    ],
+    [
+      "dreambooth",
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      null
+    ],
+    [
+      "ip_0.6",
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      0.6
+    ],
+    [
+      "ip_0.4",
+      [
+        0,
+        1
+      ],
+      0.4
+    ],
+    [
+      "ip_0.8",
+      [
+        0,
+        1
+      ],
+      0.8
+    ]
+  ]
+}

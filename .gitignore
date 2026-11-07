@@ -39,3 +39,10 @@ Lecture*/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Archives (code bundles, results zips)
+*.zip
+*.rar
+
+# Pair 1: 700 generated images (~50 MB) stay local; the sample grids, figures and tables are committed
+results/pair1_image_editing/*/images/

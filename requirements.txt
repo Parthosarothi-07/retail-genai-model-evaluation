@@ -8,6 +8,7 @@ matplotlib
 tabulate
 tqdm
 python-dotenv
+openai
 jupyter
 ipykernel
 nbformat

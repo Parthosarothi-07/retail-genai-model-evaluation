@@ -11,10 +11,10 @@ governance risk on real experiments.
 
 | # | Business task | System A | System B | Status |
 |---|---|---|---|---|
-| 1 | Personalised product photos | DreamBooth-LoRA | IP-Adapter | Planned |
-| 2 | Synthetic catalogue images | DDPM | Flow Matching | Code ready - [`pair2_flow_vs_diffusion/`](pair2_flow_vs_diffusion/) |
+| 1 | Personalised product photos | DreamBooth-LoRA | IP-Adapter | Results in (Colab) - [`pair1_image_editing/`](pair1_image_editing/) |
+| 2 | Synthetic catalogue images | DDPM | Flow Matching | Results in - [`pair2_flow_vs_diffusion/`](pair2_flow_vs_diffusion/) |
 | 3 | Fraudulent reviewer detection | GAT | FAGCN | Results in - [`pair3_gnn_fraud/`](pair3_gnn_fraud/) |
-| 4 | Listing assistant agent | LLM agent (Gemini) | LLM agent (Llama via Groq) | Planned |
+| 4 | Listing assistant agent | LLM agent (Gemini Flash-Lite, proprietary) | LLM agent (Qwen via Groq, open-weight) | Code ready - [`pair4_llm_agents/`](pair4_llm_agents/) |
 
 ## Repository structure
 

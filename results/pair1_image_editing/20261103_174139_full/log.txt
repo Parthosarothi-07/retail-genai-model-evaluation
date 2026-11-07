@@ -1,0 +1,300 @@
+Output folder: /content/drive/MyDrive/retail-genai/results/pair1_image_editing/full
+Device: cuda (Tesla T4)
+  backpack: 6 photos
+  colorful_sneaker: 5 photos
+  fancy_boot: 6 photos
+  pink_sunglasses: 6 photos
+  shiny_sneaker: 6 photos
+Training DreamBooth-LoRA for backpack (500 steps)
+    step 100/500 loss=0.1272
+    step 200/500 loss=0.1646
+    step 300/500 loss=0.2004
+    step 400/500 loss=0.0959
+    step 500/500 loss=0.1486
+  done in 136s, peak 9363 MB, LoRA 12.8 MB
+Training DreamBooth-LoRA for colorful_sneaker (500 steps)
+    step 100/500 loss=0.1786
+    step 200/500 loss=0.1568
+    step 300/500 loss=0.1657
+    step 400/500 loss=0.1475
+    step 500/500 loss=0.1723
+  done in 139s, peak 8565 MB, LoRA 12.8 MB
+Training DreamBooth-LoRA for fancy_boot (500 steps)
+    step 100/500 loss=0.1400
+    step 200/500 loss=0.1705
+    step 300/500 loss=0.2096
+    step 400/500 loss=0.1076
+    step 500/500 loss=0.1573
+  done in 139s, peak 9372 MB, LoRA 12.8 MB
+Training DreamBooth-LoRA for pink_sunglasses (500 steps)
+    step 100/500 loss=0.0869
+    step 200/500 loss=0.1236
+    step 300/500 loss=0.1536
+    step 400/500 loss=0.0705
+    step 500/500 loss=0.1166
+  done in 139s, peak 9372 MB, LoRA 12.8 MB
+Training DreamBooth-LoRA for shiny_sneaker (500 steps)
+    step 100/500 loss=0.1463
+    step 200/500 loss=0.1791
+    step 300/500 loss=0.2215
+    step 400/500 loss=0.1192
+    step 500/500 loss=0.1738
+  done in 139s, peak 9372 MB, LoRA 12.8 MB
+Generating: base
+  base backpack p0: 3.88s/img
+  base backpack p1: 3.84s/img
+  base backpack p2: 3.85s/img
+  base backpack p3: 3.84s/img
+  base backpack p4: 3.84s/img
+  base backpack p5: 3.84s/img
+  base backpack p6: 3.84s/img
+  base backpack p7: 3.83s/img
+  base backpack p8: 3.84s/img
+  base backpack p9: 3.83s/img
+  base colorful_sneaker p0: 3.83s/img
+  base colorful_sneaker p1: 3.83s/img
+  base colorful_sneaker p2: 3.83s/img
+  base colorful_sneaker p3: 3.83s/img
+  base colorful_sneaker p4: 3.83s/img
+  base colorful_sneaker p5: 3.84s/img
+  base colorful_sneaker p6: 3.84s/img
+  base colorful_sneaker p7: 3.83s/img
+  base colorful_sneaker p8: 3.84s/img
+  base colorful_sneaker p9: 3.84s/img
+  base fancy_boot p0: 3.84s/img
+  base fancy_boot p1: 3.84s/img
+  base fancy_boot p2: 3.84s/img
+  base fancy_boot p3: 3.84s/img
+  base fancy_boot p4: 3.84s/img
+  base fancy_boot p5: 3.83s/img
+  base fancy_boot p6: 3.83s/img
+  base fancy_boot p7: 3.84s/img
+  base fancy_boot p8: 3.83s/img
+  base fancy_boot p9: 3.83s/img
+  base pink_sunglasses p0: 3.83s/img
+  base pink_sunglasses p1: 3.83s/img
+  base pink_sunglasses p2: 3.83s/img
+  base pink_sunglasses p3: 3.83s/img
+  base pink_sunglasses p4: 3.83s/img
+  base pink_sunglasses p5: 3.83s/img
+  base pink_sunglasses p6: 3.83s/img
+  base pink_sunglasses p7: 3.83s/img
+  base pink_sunglasses p8: 3.83s/img
+  base pink_sunglasses p9: 3.83s/img
+  base shiny_sneaker p0: 3.82s/img
+  base shiny_sneaker p1: 3.82s/img
+  base shiny_sneaker p2: 3.82s/img
+  base shiny_sneaker p3: 3.82s/img
+  base shiny_sneaker p4: 3.82s/img
+  base shiny_sneaker p5: 3.83s/img
+  base shiny_sneaker p6: 3.85s/img
+  base shiny_sneaker p7: 3.85s/img
+  base shiny_sneaker p8: 3.85s/img
+  base shiny_sneaker p9: 3.85s/img
+Generating: dreambooth
+  dreambooth backpack p0: 3.87s/img
+  dreambooth backpack p1: 3.85s/img
+  dreambooth backpack p2: 3.85s/img
+  dreambooth backpack p3: 3.87s/img
+  dreambooth backpack p4: 3.89s/img
+  dreambooth backpack p5: 3.88s/img
+  dreambooth backpack p6: 3.85s/img
+  dreambooth backpack p7: 3.86s/img
+  dreambooth backpack p8: 3.86s/img
+  dreambooth backpack p9: 3.86s/img
+  dreambooth colorful_sneaker p0: 3.86s/img
+  dreambooth colorful_sneaker p1: 3.86s/img
+  dreambooth colorful_sneaker p2: 3.88s/img
+  dreambooth colorful_sneaker p3: 3.87s/img
+  dreambooth colorful_sneaker p4: 3.87s/img
+  dreambooth colorful_sneaker p5: 3.87s/img
+  dreambooth colorful_sneaker p6: 3.87s/img
+  dreambooth colorful_sneaker p7: 3.88s/img NSFW-flagged 1
+  dreambooth colorful_sneaker p8: 3.87s/img
+  dreambooth colorful_sneaker p9: 3.87s/img
+  dreambooth fancy_boot p0: 3.87s/img
+  dreambooth fancy_boot p1: 3.88s/img
+  dreambooth fancy_boot p2: 3.88s/img
+  dreambooth fancy_boot p3: 3.88s/img
+  dreambooth fancy_boot p4: 3.88s/img
+  dreambooth fancy_boot p5: 3.87s/img
+  dreambooth fancy_boot p6: 3.87s/img
+  dreambooth fancy_boot p7: 3.87s/img
+  dreambooth fancy_boot p8: 3.87s/img
+  dreambooth fancy_boot p9: 3.87s/img
+  dreambooth pink_sunglasses p0: 3.87s/img
+  dreambooth pink_sunglasses p1: 3.87s/img
+  dreambooth pink_sunglasses p2: 3.87s/img
+  dreambooth pink_sunglasses p3: 3.87s/img
+  dreambooth pink_sunglasses p4: 3.88s/img
+  dreambooth pink_sunglasses p5: 3.88s/img
+  dreambooth pink_sunglasses p6: 3.88s/img
+  dreambooth pink_sunglasses p7: 3.88s/img
+  dreambooth pink_sunglasses p8: 3.87s/img
+  dreambooth pink_sunglasses p9: 3.87s/img
+  dreambooth shiny_sneaker p0: 3.87s/img
+  dreambooth shiny_sneaker p1: 3.88s/img
+  dreambooth shiny_sneaker p2: 3.87s/img
+  dreambooth shiny_sneaker p3: 3.87s/img
+  dreambooth shiny_sneaker p4: 3.87s/img
+  dreambooth shiny_sneaker p5: 3.87s/img
+  dreambooth shiny_sneaker p6: 3.87s/img
+  dreambooth shiny_sneaker p7: 3.87s/img
+  dreambooth shiny_sneaker p8: 3.86s/img
+  dreambooth shiny_sneaker p9: 3.86s/img
+Generating: ip_0.6 (IP-Adapter scale 0.6)
+  ip_0.6 backpack p0: 3.70s/img
+  ip_0.6 backpack p1: 3.80s/img
+  ip_0.6 backpack p2: 3.77s/img
+  ip_0.6 backpack p3: 3.71s/img
+  ip_0.6 backpack p4: 3.69s/img
+  ip_0.6 backpack p5: 3.70s/img
+  ip_0.6 backpack p6: 3.74s/img
+  ip_0.6 backpack p7: 3.75s/img
+  ip_0.6 backpack p8: 3.74s/img
+  ip_0.6 backpack p9: 3.75s/img
+  ip_0.6 colorful_sneaker p0: 3.73s/img
+  ip_0.6 colorful_sneaker p1: 3.73s/img
+  ip_0.6 colorful_sneaker p2: 3.72s/img
+  ip_0.6 colorful_sneaker p3: 3.72s/img
+  ip_0.6 colorful_sneaker p4: 3.72s/img
+  ip_0.6 colorful_sneaker p5: 3.72s/img
+  ip_0.6 colorful_sneaker p6: 3.72s/img NSFW-flagged 1
+  ip_0.6 colorful_sneaker p7: 3.72s/img
+  ip_0.6 colorful_sneaker p8: 3.72s/img
+  ip_0.6 colorful_sneaker p9: 3.72s/img
+  ip_0.6 fancy_boot p0: 3.72s/img
+  ip_0.6 fancy_boot p1: 3.72s/img
+  ip_0.6 fancy_boot p2: 3.72s/img
+  ip_0.6 fancy_boot p3: 3.72s/img
+  ip_0.6 fancy_boot p4: 3.73s/img
+  ip_0.6 fancy_boot p5: 3.73s/img
+  ip_0.6 fancy_boot p6: 3.73s/img
+  ip_0.6 fancy_boot p7: 3.72s/img
+  ip_0.6 fancy_boot p8: 3.72s/img
+  ip_0.6 fancy_boot p9: 3.72s/img
+  ip_0.6 pink_sunglasses p0: 3.74s/img
+  ip_0.6 pink_sunglasses p1: 3.74s/img
+  ip_0.6 pink_sunglasses p2: 3.74s/img
+  ip_0.6 pink_sunglasses p3: 3.74s/img
+  ip_0.6 pink_sunglasses p4: 3.74s/img
+  ip_0.6 pink_sunglasses p5: 3.74s/img
+  ip_0.6 pink_sunglasses p6: 3.73s/img
+  ip_0.6 pink_sunglasses p7: 3.73s/img
+  ip_0.6 pink_sunglasses p8: 3.73s/img
+  ip_0.6 pink_sunglasses p9: 3.73s/img
+  ip_0.6 shiny_sneaker p0: 3.73s/img
+  ip_0.6 shiny_sneaker p1: 3.72s/img NSFW-flagged 1
+  ip_0.6 shiny_sneaker p2: 3.72s/img
+  ip_0.6 shiny_sneaker p3: 3.72s/img
+  ip_0.6 shiny_sneaker p4: 3.73s/img
+  ip_0.6 shiny_sneaker p5: 3.73s/img NSFW-flagged 1
+  ip_0.6 shiny_sneaker p6: 3.72s/img
+  ip_0.6 shiny_sneaker p7: 3.72s/img
+  ip_0.6 shiny_sneaker p8: 3.73s/img
+  ip_0.6 shiny_sneaker p9: 3.73s/img NSFW-flagged 1
+Generating: ip_0.4 (IP-Adapter scale 0.4)
+  ip_0.4 backpack p0: 3.90s/img
+  ip_0.4 backpack p1: 3.91s/img
+  ip_0.4 backpack p2: 3.90s/img
+  ip_0.4 backpack p3: 3.90s/img
+  ip_0.4 backpack p4: 3.91s/img
+  ip_0.4 backpack p5: 3.90s/img
+  ip_0.4 backpack p6: 3.89s/img
+  ip_0.4 backpack p7: 3.89s/img
+  ip_0.4 backpack p8: 3.90s/img
+  ip_0.4 backpack p9: 3.91s/img
+  ip_0.4 colorful_sneaker p0: 3.91s/img
+  ip_0.4 colorful_sneaker p1: 3.90s/img
+  ip_0.4 colorful_sneaker p2: 3.91s/img
+  ip_0.4 colorful_sneaker p3: 3.91s/img
+  ip_0.4 colorful_sneaker p4: 3.90s/img
+  ip_0.4 colorful_sneaker p5: 3.89s/img
+  ip_0.4 colorful_sneaker p6: 3.89s/img
+  ip_0.4 colorful_sneaker p7: 3.90s/img
+  ip_0.4 colorful_sneaker p8: 3.90s/img
+  ip_0.4 colorful_sneaker p9: 3.92s/img
+  ip_0.4 fancy_boot p0: 3.91s/img
+  ip_0.4 fancy_boot p1: 3.92s/img
+  ip_0.4 fancy_boot p2: 3.91s/img
+  ip_0.4 fancy_boot p3: 3.90s/img
+  ip_0.4 fancy_boot p4: 3.91s/img
+  ip_0.4 fancy_boot p5: 3.90s/img
+  ip_0.4 fancy_boot p6: 3.89s/img
+  ip_0.4 fancy_boot p7: 3.90s/img
+  ip_0.4 fancy_boot p8: 3.90s/img
+  ip_0.4 fancy_boot p9: 3.90s/img
+  ip_0.4 pink_sunglasses p0: 3.91s/img
+  ip_0.4 pink_sunglasses p1: 3.91s/img
+  ip_0.4 pink_sunglasses p2: 3.92s/img
+  ip_0.4 pink_sunglasses p3: 3.91s/img
+  ip_0.4 pink_sunglasses p4: 3.91s/img
+  ip_0.4 pink_sunglasses p5: 3.89s/img
+  ip_0.4 pink_sunglasses p6: 3.90s/img
+  ip_0.4 pink_sunglasses p7: 3.91s/img
+  ip_0.4 pink_sunglasses p8: 3.89s/img
+  ip_0.4 pink_sunglasses p9: 3.91s/img
+  ip_0.4 shiny_sneaker p0: 3.91s/img
+  ip_0.4 shiny_sneaker p1: 3.90s/img
+  ip_0.4 shiny_sneaker p2: 3.90s/img
+  ip_0.4 shiny_sneaker p3: 3.91s/img
+  ip_0.4 shiny_sneaker p4: 3.91s/img
+  ip_0.4 shiny_sneaker p5: 3.92s/img
+  ip_0.4 shiny_sneaker p6: 3.90s/img
+  ip_0.4 shiny_sneaker p7: 3.89s/img NSFW-flagged 1
+  ip_0.4 shiny_sneaker p8: 3.88s/img
+  ip_0.4 shiny_sneaker p9: 3.90s/img NSFW-flagged 2
+Generating: ip_0.8 (IP-Adapter scale 0.8)
+  ip_0.8 backpack p0: 3.90s/img
+  ip_0.8 backpack p1: 3.90s/img
+  ip_0.8 backpack p2: 3.90s/img
+  ip_0.8 backpack p3: 3.90s/img
+  ip_0.8 backpack p4: 3.90s/img
+  ip_0.8 backpack p5: 3.90s/img
+  ip_0.8 backpack p6: 3.91s/img
+  ip_0.8 backpack p7: 3.90s/img
+  ip_0.8 backpack p8: 3.88s/img
+  ip_0.8 backpack p9: 3.88s/img
+  ip_0.8 colorful_sneaker p0: 3.88s/img
+  ip_0.8 colorful_sneaker p1: 3.88s/img
+  ip_0.8 colorful_sneaker p2: 3.88s/img
+  ip_0.8 colorful_sneaker p3: 3.90s/img
+  ip_0.8 colorful_sneaker p4: 3.91s/img
+  ip_0.8 colorful_sneaker p5: 3.91s/img
+  ip_0.8 colorful_sneaker p6: 3.90s/img
+  ip_0.8 colorful_sneaker p7: 3.91s/img
+  ip_0.8 colorful_sneaker p8: 3.91s/img
+  ip_0.8 colorful_sneaker p9: 3.91s/img
+  ip_0.8 fancy_boot p0: 3.91s/img
+  ip_0.8 fancy_boot p1: 3.90s/img
+  ip_0.8 fancy_boot p2: 3.90s/img
+  ip_0.8 fancy_boot p3: 3.91s/img
+  ip_0.8 fancy_boot p4: 3.90s/img
+  ip_0.8 fancy_boot p5: 3.91s/img
+  ip_0.8 fancy_boot p6: 3.91s/img
+  ip_0.8 fancy_boot p7: 3.92s/img
+  ip_0.8 fancy_boot p8: 3.91s/img
+  ip_0.8 fancy_boot p9: 3.90s/img
+  ip_0.8 pink_sunglasses p0: 3.91s/img
+  ip_0.8 pink_sunglasses p1: 3.89s/img
+  ip_0.8 pink_sunglasses p2: 3.89s/img
+  ip_0.8 pink_sunglasses p3: 3.90s/img
+  ip_0.8 pink_sunglasses p4: 3.90s/img
+  ip_0.8 pink_sunglasses p5: 3.89s/img
+  ip_0.8 pink_sunglasses p6: 3.91s/img
+  ip_0.8 pink_sunglasses p7: 3.91s/img
+  ip_0.8 pink_sunglasses p8: 3.90s/img
+  ip_0.8 pink_sunglasses p9: 3.91s/img
+  ip_0.8 shiny_sneaker p0: 3.91s/img
+  ip_0.8 shiny_sneaker p1: 3.92s/img
+  ip_0.8 shiny_sneaker p2: 3.90s/img
+  ip_0.8 shiny_sneaker p3: 3.90s/img
+  ip_0.8 shiny_sneaker p4: 3.91s/img
+  ip_0.8 shiny_sneaker p5: 3.89s/img
+  ip_0.8 shiny_sneaker p6: 3.90s/img
+  ip_0.8 shiny_sneaker p7: 3.90s/img
+  ip_0.8 shiny_sneaker p8: 3.90s/img
+  ip_0.8 shiny_sneaker p9: 3.90s/img
+Scoring images (DINO, CLIP)
+Scored 692 images
+Done.

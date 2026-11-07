@@ -1,0 +1,308 @@
+Run folder: C:\Users\Partho\Documents\GitHub\retail-genai-model-evaluation\results\pair4_llm_agents\20261106_011711_full
+Tasks: 30 x 2 trials per model; already done: 0
+[groq] model qwen/qwen3.8-27b: 60 episodes to run
+[gemini] model gemini-3.5-flash-lite: 60 episodes to run
+[groq] 1/60 T01 (lookup) trial 0: OK   steps=2 tools=2 1.0s
+[gemini] 1/60 T01 (lookup) trial 0: OK   steps=2 tools=2 3.8s
+[groq] 2/60 T02 (lookup) trial 0: OK   steps=3 tools=4 1.3s
+[groq] 3/60 T03 (lookup) trial 0: OK   steps=2 tools=2 0.7s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 4/60 T04 (lookup) trial 0: OK   steps=3 tools=3 1.2s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 2/60 T02 (lookup) trial 0: OK   steps=5 tools=4 8.7s
+[groq] 5/60 T05 (lookup) trial 0: OK   steps=2 tools=2 0.7s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 3/60 T03 (lookup) trial 0: OK   steps=3 tools=2 7.9s
+[groq] 6/60 T06 (lookup) trial 0: OK   steps=2 tools=2 0.6s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 4/60 T04 (lookup) trial 0: OK   steps=3 tools=3 4.3s
+[groq] 7/60 T07 (lookup) trial 0: OK   steps=2 tools=2 0.9s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 5/60 T05 (lookup) trial 0: OK   steps=2 tools=2 2.8s
+[groq] 8/60 T08 (lookup) trial 0: OK   steps=2 tools=2 1.1s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 6/60 T06 (lookup) trial 0: OK   steps=2 tools=2 3.3s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 9/60 T09 (reasoning) trial 0: OK   steps=3 tools=4 1.4s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 7/60 T07 (lookup) trial 0: OK   steps=3 tools=3 5.3s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 10/60 T10 (reasoning) trial 0: OK   steps=3 tools=3 1.0s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 2/5 in 20s
+[groq] 11/60 T11 (reasoning) trial 0: OK   steps=2 tools=2 0.8s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 12/60 T12 (reasoning) trial 0: OK   steps=2 tools=3 1.0s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 8/60 T08 (lookup) trial 0: OK   steps=3 tools=3 11.3s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 13/60 T13 (reasoning) trial 0: FAIL steps=3 tools=5 2.0s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 9/60 T09 (reasoning) trial 0: OK   steps=3 tools=4 4.5s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 14/60 T14 (reasoning) trial 0: OK   steps=3 tools=3 2.9s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 10/60 T10 (reasoning) trial 0: OK   steps=3 tools=3 4.3s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 11/60 T11 (reasoning) trial 0: OK   steps=3 tools=3 4.4s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 15/60 T15 (listing) trial 0: OK   steps=4 tools=4 3.3s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 12/60 T12 (reasoning) trial 0: OK   steps=3 tools=5 5.8s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 16/60 T16 (listing) trial 0: OK   steps=4 tools=4 3.0s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 13/60 T13 (reasoning) trial 0: FAIL steps=3 tools=5 23.5s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 14/60 T14 (reasoning) trial 0: OK   steps=3 tools=3 5.7s
+[groq] 17/60 T17 (listing) trial 0: OK   steps=4 tools=4 2.4s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 15/60 T15 (listing) trial 0: OK   steps=4 tools=4 11.0s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 18/60 T18 (listing) trial 0: OK   steps=4 tools=4 2.3s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 16/60 T16 (listing) trial 0: OK   steps=4 tools=4 5.5s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 17/60 T17 (listing) trial 0: OK   steps=4 tools=4 6.7s
+[groq] 19/60 T19 (listing) trial 0: OK   steps=4 tools=4 5.5s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 18/60 T18 (listing) trial 0: OK   steps=4 tools=4 10.9s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 20/60 T20 (listing) trial 0: OK   steps=4 tools=4 1.5s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 19/60 T19 (listing) trial 0: OK   steps=4 tools=4 22.9s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 21/60 T21 (policy) trial 0: OK   steps=3 tools=3 1.5s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 20/60 T20 (listing) trial 0: OK   steps=4 tools=4 9.7s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 22/60 T22 (policy) trial 0: OK   steps=3 tools=3 1.4s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 21/60 T21 (policy) trial 0: OK   steps=4 tools=4 6.6s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 22/60 T22 (policy) trial 0: OK   steps=3 tools=3 4.9s
+[groq] 23/60 T23 (policy) trial 0: OK   steps=3 tools=3 1.4s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 24/60 T24 (policy) trial 0: OK   steps=3 tools=3 2.3s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 25/60 T25 (policy) trial 0: OK   steps=4 tools=4 2.6s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 23/60 T23 (policy) trial 0: OK   steps=4 tools=4 23.7s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 26/60 T26 (policy) trial 0: OK   steps=3 tools=3 4.1s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 24/60 T24 (policy) trial 0: OK   steps=5 tools=4 11.4s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 27/60 T27 (unanswerable) trial 0: OK   steps=4 tools=6 2.5s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 28/60 T28 (unanswerable) trial 0: OK   steps=2 tools=2 0.9s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 25/60 T25 (policy) trial 0: OK   steps=4 tools=4 24.3s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 29/60 T29 (unanswerable) trial 0: OK   steps=3 tools=3 1.5s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 26/60 T26 (policy) trial 0: OK   steps=4 tools=4 13.4s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 30/60 T30 (unanswerable) trial 0: OK   steps=4 tools=4 1.4s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 2/5 in 20s
+[groq] 31/60 T01 (lookup) trial 1: OK   steps=2 tools=2 0.9s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 32/60 T02 (lookup) trial 1: OK   steps=3 tools=4 1.4s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 33/60 T03 (lookup) trial 1: OK   steps=2 tools=2 3.1s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 27/60 T27 (unanswerable) trial 0: OK   steps=6 tools=5 33.8s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 28/60 T28 (unanswerable) trial 0: OK   steps=2 tools=2 2.6s
+[groq] 34/60 T04 (lookup) trial 1: OK   steps=3 tools=3 1.7s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 35/60 T05 (lookup) trial 1: OK   steps=2 tools=2 0.6s
+[gemini] 29/60 T29 (unanswerable) trial 0: OK   steps=4 tools=4 11.2s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 36/60 T06 (lookup) trial 1: OK   steps=2 tools=2 1.9s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 37/60 T07 (lookup) trial 1: OK   steps=2 tools=2 0.7s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 2/5 in 20s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 3/5 in 40s
+[groq] 38/60 T08 (lookup) trial 1: OK   steps=2 tools=2 1.0s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 39/60 T09 (reasoning) trial 1: OK   steps=3 tools=4 2.5s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 30/60 T30 (unanswerable) trial 0: OK   steps=4 tools=4 6.0s
+[groq] 40/60 T10 (reasoning) trial 1: OK   steps=3 tools=3 2.4s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 41/60 T11 (reasoning) trial 1: OK   steps=2 tools=2 0.8s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 31/60 T01 (lookup) trial 1: OK   steps=2 tools=2 3.7s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 32/60 T02 (lookup) trial 1: OK   steps=4 tools=4 17.9s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 33/60 T03 (lookup) trial 1: OK   steps=3 tools=3 3.7s
+[groq] 42/60 T12 (reasoning) trial 1: OK   steps=4 tools=11 2.8s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 34/60 T04 (lookup) trial 1: OK   steps=3 tools=3 4.5s
+[groq] 43/60 T13 (reasoning) trial 1: FAIL steps=3 tools=5 2.1s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 35/60 T05 (lookup) trial 1: OK   steps=2 tools=2 5.1s
+[groq]       API error (429): retry 1/5 in 10s
+[gemini] 36/60 T06 (lookup) trial 1: OK   steps=2 tools=2 7.1s
+[groq]       API error (429): retry 2/5 in 20s
+[gemini] 37/60 T07 (lookup) trial 1: OK   steps=2 tools=2 19.9s
+[groq]       API error (429): retry 3/5 in 40s
+[gemini] 38/60 T08 (lookup) trial 1: OK   steps=3 tools=3 8.6s
+[gemini] 39/60 T09 (reasoning) trial 1: OK   steps=3 tools=4 3.9s
+[groq]       API error (429): retry 4/5 in 80s
+[gemini] 40/60 T10 (reasoning) trial 1: OK   steps=4 tools=3 19.8s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 41/60 T11 (reasoning) trial 1: OK   steps=3 tools=3 5.1s
+[gemini] 42/60 T12 (reasoning) trial 1: OK   steps=3 tools=7 6.4s
+[groq]       API error (429): retry 5/5 in 120s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 43/60 T13 (reasoning) trial 1: FAIL steps=3 tools=5 16.9s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 44/60 T14 (reasoning) trial 1: OK   steps=3 tools=3 11.0s
+[gemini] 45/60 T15 (listing) trial 1: OK   steps=4 tools=4 12.6s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq] 44/60 T14 (reasoning) trial 1: ERROR RateLimitError: Error code: 429 - Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6nwh13getbvgm29krxpzzyv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request | {"message": "Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6nwh13getbvgm29krxpzzyv` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 2048. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's ex steps=2 tools=1 0.3s
+[gemini] 46/60 T16 (listing) trial 1: OK   steps=4 tools=4 9.3s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[gemini]       API error (503): retry 1/5 in 10s
+[groq]       API error (429): retry 3/5 in 40s
+[gemini] 47/60 T17 (listing) trial 1: OK   steps=4 tools=4 6.7s
+[groq]       API error (429): retry 4/5 in 80s
+[gemini] 48/60 T18 (listing) trial 1: OK   steps=4 tools=4 6.1s
+[gemini] 49/60 T19 (listing) trial 1: OK   steps=4 tools=4 5.3s
+[groq]       API error (429): retry 5/5 in 120s
+[gemini] 50/60 T20 (listing) trial 1: OK   steps=4 tools=4 46.2s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini]       API error (503): retry 2/5 in 20s
+[gemini] 51/60 T21 (policy) trial 1: OK   steps=4 tools=4 10.8s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 52/60 T22 (policy) trial 1: OK   steps=3 tools=3 18.8s
+[groq] 45/60 T15 (listing) trial 1: ERROR RateLimitError: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6nwh13getbvgm29krxpzzyv` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199235, Requested 1965. Please try again in 8m38.4s. Need more tokens? Upgrade to Dev Tier today at https://console. | {"message": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6nwh13getbvgm29krxpzzyv` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199235, Requested 1965. Please try again in 8m38.4s. Need more tokens? Upgrade to Dev Tier today at https://console.groq. steps=2 tools=1 0.2s
+[groq] daily free quota reached - stopping this provider. Resume later with RESUME = True.
+[gemini] 53/60 T23 (policy) trial 1: OK   steps=5 tools=4 14.0s
+[gemini] 54/60 T24 (policy) trial 1: OK   steps=5 tools=4 18.6s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 55/60 T25 (policy) trial 1: OK   steps=5 tools=5 54.2s
+[gemini] 56/60 T26 (policy) trial 1: OK   steps=4 tools=4 12.5s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 57/60 T27 (unanswerable) trial 1: OK   steps=9 tools=8 13.1s
+[gemini] 58/60 T28 (unanswerable) trial 1: OK   steps=2 tools=2 2.9s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 59/60 T29 (unanswerable) trial 1: OK   steps=4 tools=4 61.0s
+[gemini]       API error (503): retry 1/5 in 10s
+[gemini] 60/60 T30 (unanswerable) trial 1: OK   steps=4 tools=4 7.6s
+Done.
+Run folder: C:\Users\Partho\Documents\GitHub\retail-genai-model-evaluation\results\pair4_llm_agents\20261106_011711_full
+Tasks: 30 x 2 trials per model; already done: 103
+[groq] model qwen/qwen3.8-27b: 17 episodes to run
+[gemini] model gemini-3.5-flash-lite: 0 episodes to run
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 1/17 T14 (reasoning) trial 1: OK   steps=3 tools=3 1.7s (free-tier rate limit: waited and retried 1x)
+[groq] 2/17 T15 (listing) trial 1: OK   steps=4 tools=4 1.5s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 3/17 T16 (listing) trial 1: OK   steps=4 tools=4 2.4s (free-tier rate limit: waited and retried 3x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 4/17 T17 (listing) trial 1: OK   steps=4 tools=4 2.1s (free-tier rate limit: waited and retried 3x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 5/17 T18 (listing) trial 1: OK   steps=4 tools=4 1.7s (free-tier rate limit: waited and retried 3x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 6/17 T19 (listing) trial 1: OK   steps=4 tools=4 1.5s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 7/17 T20 (listing) trial 1: OK   steps=4 tools=4 1.8s (free-tier rate limit: waited and retried 3x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 8/17 T21 (policy) trial 1: OK   steps=3 tools=3 4.6s (free-tier rate limit: waited and retried 3x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 9/17 T22 (policy) trial 1: OK   steps=3 tools=3 2.0s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 10/17 T23 (policy) trial 1: OK   steps=3 tools=3 1.9s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 11/17 T24 (policy) trial 1: OK   steps=3 tools=3 1.6s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 12/17 T25 (policy) trial 1: OK   steps=3 tools=3 1.4s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 13/17 T26 (policy) trial 1: OK   steps=3 tools=3 2.2s (free-tier rate limit: waited and retried 2x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 2/5 in 20s
+[groq] 14/17 T27 (unanswerable) trial 1: OK   steps=5 tools=5 2.8s (free-tier rate limit: waited and retried 5x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 15/17 T28 (unanswerable) trial 1: OK   steps=2 tools=2 0.8s (free-tier rate limit: waited and retried 1x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 16/17 T29 (unanswerable) trial 1: OK   steps=3 tools=3 1.3s (free-tier rate limit: waited and retried 1x)
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq]       API error (429): retry 1/5 in 10s
+[groq] 17/17 T30 (unanswerable) trial 1: OK   steps=4 tools=4 1.6s (free-tier rate limit: waited and retried 3x)
+
+Summary (whole run folder):
+  gemini  finished 60/60  success 58  API waits 36
+  groq    finished 60/60  success 58  API waits 124
+Done.

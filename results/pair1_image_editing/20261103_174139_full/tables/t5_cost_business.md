@@ -1,0 +1,4 @@
+| method              |   setup_per_new_product_s |   extra_storage_per_product_mb |   generation_s_per_image |   gpu_hours_100_products_x_20_images |   gpu_cost_aud |   train_peak_gpu_mb |   trainable_params |
+|:--------------------|--------------------------:|-------------------------------:|-------------------------:|-------------------------------------:|---------------:|--------------------:|-------------------:|
+| DreamBooth-LoRA (A) |                   138.312 |                         12.793 |                    3.87  |                                5.992 |          4.794 |              9208.7 |        3.18874e+06 |
+| IP-Adapter 0.6 (B)  |                     0     |                          0     |                    3.728 |                                2.071 |          1.657 |               nan   |      nan           |
