@@ -81,7 +81,7 @@ Every command has `--quick` (a few minutes) and `--resume`. Datasets download au
 
 ## Notes
 
-Developed as a postgraduate project for COMP8410 Advanced Topics in AI at Macquarie University (2026). The code was written with AI assistance; I designed the comparisons, ran every experiment, checked the outputs against the saved results, and fixed the problems listed in each pair's implementation statement. All data is public or synthetic.
+Developed as a postgraduate project for COMP8410 Advanced Topics in AI at Macquarie University (2026). The code was verified with AI assistance; I designed the comparisons, ran every experiment, checked the outputs against the saved results, and fixed the problems listed in each pair's implementation statement. All data is public or synthetic.
 
 ## Licence
 
