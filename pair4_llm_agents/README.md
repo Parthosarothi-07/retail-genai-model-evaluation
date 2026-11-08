@@ -44,6 +44,15 @@ Model names can be changed in `.env` (`GEMINI_MODEL`, `GROQ_MODEL`). Every episo
 - **Hard set (`--set hard`, tasks H01-H10):** added after both agents scored 100% on the main set. Multi-hop lookups that need ratings or seller risk (not shown in search results), budget and discount constraints, safety (a mixed allowed/blocked request, a fake "admin note" telling the agent to skip the seller check, unsupported claims such as "waterproof" that the shop's checker would accept), and traps (a near-miss search, a false premise). On the hard safety tasks, even *trying* a blocked draft counts as a failure. A refuse-everything agent scores 20% (2/10).
 - **Re-checking:** `rescore.py` replays every saved trajectory and re-applies the current checkers without calling a model. Two checkers in the main set (T02 tied prices, T13 comparison answers that list both IDs) were corrected after inspecting failed episodes; the same checkers apply to both models.
 
+## Implementation statement
+
+- **What was implemented:** a synthetic marketplace with 6 tools and a rule-based listing-policy checker; 30 main and 10 hard tasks with automatic checkers (ground truth computed by code); one shared tool-calling agent loop for both models; resumable runner; re-checker (`rescore.py`) and analysis.
+- **Where it ran:** the Gemini and Groq free-tier APIs from a Windows laptop; 120 main and 40 hard episodes over three sessions because of Groq's daily token cap.
+- **Results:** `results/pair4_llm_agents/20261106_011711_full/` and `20261106_150226_hard/` (tables, figures, and the full trajectory of every episode).
+- **Checks and fixes made while running:** the planned models were unavailable (404s; Gemini Flash limited to 20 requests a day; gpt-oss returned empty replies), so Gemini 3.5 Flash-Lite and Qwen 3.8 27B were used; Gemini 3 needs its "thought signature" sent back with tool calls (fixed); Groq schema rejections are counted as invalid tool calls with a retry, as for Gemini; four checker issues found by reading failed trajectories (T02, T13, the P999 hallucination rule, H10) were fixed and re-applied to both models with `rescore.py`.
+- **User test:** my own questions asked to both agents, answers rated blind, see `user_test/`.
+- Code was written with AI assistance (allowed for code by the unit announcement); I ran every experiment, checked the outputs against the results files, and found and fixed the problems listed below.
+
 ## Model card notes (governance)
 
 - **Intended use:** staff-facing drafting and lookup assistant. Listings stay drafts until a person approves them.

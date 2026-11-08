@@ -41,6 +41,16 @@ python -m pair2_flow_vs_diffusion.analyze                   # tables and figures
 - **Sampling sweep (guidance w = 2):** DDIM with 5, 10, 20, 50, 100 and 250 steps, DDPM ancestral with 1000 steps, Euler with 5, 10, 20, 50 and 100 steps, Heun with 5, 10, 20 and 50 steps. Also a guidance sweep (w = 1, 2, 4) at 50 steps.
 - **Evaluation:** 2,000 class-balanced images per configuration (200 per category); the same count for both methods. Inception-based FID is unreliable for 28×28 greyscale images, so FID, precision and recall use features from a Fashion-MNIST classifier trained once with a fixed seed. Its test accuracy and a real-vs-real FID floor are reported in `reference.json`. Because these features are not Inception features, FID values are on a different scale from published Inception-FID numbers and should only be compared within this project.
 
+## Implementation statement
+
+- **What was implemented:** one shared class-conditional U-Net, DDPM (DDPM and DDIM samplers) and Flow Matching (Euler and Heun samplers) trained with an identical loop, a Fashion-MNIST feature extractor for FID/precision/recall, a memorisation check, and paired tests at matched compute.
+- **Where it ran:** Windows laptop, RTX 3060 6 GB; about 2–2.5 hours for 6 trainings (2 methods × 3 seeds) and all sampling sweeps.
+- **Data:** Fashion-MNIST, downloaded automatically by `data.py`.
+- **Results:** `results/pair2_flow_vs_diffusion/20261103_225803_full/` (tables `t1`–`t8`, figures `f1`–`f6`, sample grids; checkpoints stay local).
+- **Checks and fixes made while running:** a SciPy API change broke the FID matrix square root (fixed); near-singular covariance matrices gave warnings (small diagonal offset added); evaluation size reduced to 2,000 images per setting to fit the time available; the memorisation check turned out to cover only the first 5 categories, which is reported as a limitation.
+- **User test:** blind ratings of fresh samples at matched compute, see `user_test/`.
+- Code was written with AI assistance (allowed for code by the unit announcement); I ran every experiment, checked the outputs against the results files, and found and fixed the problems listed below.
+
 ## Model card notes (governance)
 
 - **Intended use:** placeholder and augmentation imagery. Not a substitute for real product photos shown to buyers as the actual item.

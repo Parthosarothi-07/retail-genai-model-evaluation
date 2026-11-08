@@ -47,6 +47,16 @@ Results are written to `results/pair3_gnn_fraud/<timestamp>/`:
 - **Seeds:** 5 per configuration. The paired t-test is the main significance test (Wilcoxon cannot go below p = 0.0625 with 5 pairs).
 - **Dense relations:** Homo and U-S-U are capped at 100 sampled neighbours per user, because full-batch attention on 7–9M edges exceeds 6 GB of GPU memory. This is reported as a scalability limitation.
 
+## Implementation statement
+
+- **What was implemented:** MLP, GCN, GAT and FAGCN with the same depth and hidden size; training with early stopping; technical and business metrics (AUC-PR, AUC-ROC, Precision@5%, expected cost); label-efficiency, camouflage-robustness, degree-fairness and edge-weight analyses; paired tests over 5 seeds.
+- **Where it ran:** Windows laptop, RTX 3060 6 GB; about 1–1.5 hours for the full run.
+- **Data:** the Amazon fraud graph from the CARE-GNN repository, downloaded automatically by `data.py`.
+- **Results:** `results/pair3_gnn_fraud/20261103_212145_full/` (tables `t0`–`t7`, figures `f1`–`f7`, per-run `runs.csv`, `homophily.json`).
+- **Checks and fixes made while running:** full-batch attention on the dense relations ran out of GPU memory, so they were capped at 100 neighbours (reported as a limitation); a first run with a 300-epoch limit showed GAT had not converged (best epochs 292–300), so all models were rerun with a 1,000-epoch limit; results were kept in a JSON-lines log because runs with different columns broke the CSV.
+- **User test:** reviewer questionnaire, see `user_test/`.
+- Code was written with AI assistance (allowed for code by the unit announcement); I ran every experiment, checked the outputs against the results files, and found and fixed the problems listed below.
+
 ## Model card notes (governance)
 
 - **Intended use:** prioritising human review of suspicious accounts. Not for automatic bans: a person decides.

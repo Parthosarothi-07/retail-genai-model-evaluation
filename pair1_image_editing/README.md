@@ -39,6 +39,16 @@ The full run takes about 1.5 hours: 5 LoRA trainings of 500 steps and about 700 
 - **Generation:** 10 scenes × 5 products. 4 seeds for DreamBooth and IP-Adapter 0.6, 2 seeds for the baseline and the scale sweep.
 - **Metrics:** DINO ViT-S/16 and CLIP ViT-B/32 similarities as in the DreamBooth paper, plus seed diversity. Paired tests over the 50 product-scene pairs.
 
+## Implementation statement
+
+- **What was implemented:** DreamBooth-LoRA training (rank 16, 500 steps) and generation, IP-Adapter generation at three scales, plain SD 1.5 as a baseline, automatic scoring (DINO, CLIP-I, CLIP-T, diversity, memorisation), paired tests and cost estimates.
+- **Where it ran:** Google Colab, T4 GPU (16 GB), about 1.5 hours for the full run (`env.json` in the results folder records the exact versions).
+- **Data:** 5 fashion subjects from the public DreamBooth dataset, downloaded by `data.py`; 10 scene prompts × 2–4 seeds; 700 generated images.
+- **Results:** `results/pair1_image_editing/20261103_174139_full/` (tables `t1`–`t6`, figures `f1`–`f4`, sample grids, per-image log `generation.jsonl`). The 700 images stay local (too large for the repository).
+- **Checks and fixes made while running:** removed an incompatible `torchao` package that broke PEFT on Colab; found that `groups.csv` under-counts NSFW flags when every seed of a scene is flagged (IP-Adapter 0.4 shows 1, the log shows 3) and reported the corrected count.
+- **User test:** blind side-by-side ratings, see `user_test/`.
+- Code was written with AI assistance (allowed for code by the unit announcement); I ran every experiment, checked the outputs against the results files, and found and fixed the problems listed below.
+
 ## Model card notes (governance)
 
 - **Intended use:** draft marketing imagery reviewed by staff before publishing. Images must be labelled as AI-generated and must not misrepresent the product.

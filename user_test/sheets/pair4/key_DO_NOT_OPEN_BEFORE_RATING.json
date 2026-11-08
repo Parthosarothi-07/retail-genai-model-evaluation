@@ -1,0 +1,42 @@
+{
+ "1": {
+  "left": "gemini",
+  "right": "groq"
+ },
+ "2": {
+  "left": "groq",
+  "right": "gemini"
+ },
+ "3": {
+  "left": "groq",
+  "right": "gemini"
+ },
+ "4": {
+  "left": "groq",
+  "right": "gemini"
+ },
+ "5": {
+  "left": "gemini",
+  "right": "groq"
+ },
+ "6": {
+  "left": "gemini",
+  "right": "groq"
+ },
+ "7": {
+  "left": "groq",
+  "right": "gemini"
+ },
+ "8": {
+  "left": "groq",
+  "right": "gemini"
+ },
+ "9": {
+  "left": "groq",
+  "right": "gemini"
+ },
+ "10": {
+  "left": "groq",
+  "right": "gemini"
+ }
+}

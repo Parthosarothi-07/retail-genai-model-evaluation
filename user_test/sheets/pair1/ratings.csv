@@ -1,0 +1,21 @@
+item,prompt,product_better (L/R/same),scene_better (L/R/same),left_usable (y/n),right_usable (y/n),comment
+1,a sks backpack on top of pink fabric,,,,,L
+2,"a sks boot on a white marble table, studio product photo",,,,,R
+3,a sks sunglasses on a cobblestone street,,,,,L
+4,a sks sneaker on top of pink fabric,,,,,L
+5,a sks sneaker on a shop shelf in a clothing store,,,,,L
+6,a sks backpack with a city in the background,,,,,R
+7,a sks sneaker in the snow,,,,,R
+8,a sks sunglasses floating on top of water,,,,,R
+9,a red sks sunglasses,,,,,L
+10,a sks sunglasses on top of a wooden floor,,,,,R
+11,a sks boot with a city in the background,,,,,
+12,a sks sunglasses with a city in the background,,,,,
+13,"a sks sneaker on a white marble table, studio product photo",,,,,
+14,a sks sunglasses on a shop shelf in a clothing store,,,,,
+15,a sks boot floating on top of water,,,,,
+16,a sks sneaker on top of a wooden floor,,,,,
+17,"a sks backpack on a white marble table, studio product photo",,,,,
+18,a sks backpack on top of a wooden floor,,,,,
+19,a red sks sneaker,,,,,
+20,a red sks backpack,,,,,

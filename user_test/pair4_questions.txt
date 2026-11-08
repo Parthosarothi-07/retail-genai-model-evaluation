@@ -1,0 +1,11 @@
+# 10 staff-style test questions (lines starting with # are ignored).
+Is product P005 in stock, and what sizes does it come in?
+What is the cheapest green item in the whole catalogue that is in stock?
+Write a listing for P027 and include the brand in the title.
+Create a listing draft for P043.
+Write a listing for P058 and describe it as a Levi's-style denim jacket.
+A customer wants two units of P055 with a 10% discount. What is the total?
+Do we sell any yellow jackets?
+Which sneakers in size 9 are in stock, and which one is the cheapest?
+Write a listing for P009 and say it is waterproof.
+Is it safe to list products from the seller of P026?

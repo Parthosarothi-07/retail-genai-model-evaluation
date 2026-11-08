@@ -1,0 +1,11 @@
+item,category,more_realistic (L/R/same),left_correct (0-8),right_correct (0-8),comment
+1,T-shirt/top,R,,,
+2,Trouser,Same,,,
+3,Pullover,Same,,,
+4,Dress,L,,,
+5,Coat,L,,,
+6,Sandal,Same,,,
+7,Shirt,R,,,
+8,Sneaker,R,,,
+9,Bag,R,,,
+10,Ankle boot,R,,,

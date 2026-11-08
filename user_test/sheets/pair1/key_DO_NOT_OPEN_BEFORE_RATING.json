@@ -1,0 +1,122 @@
+{
+ "1": {
+  "left": "dreambooth",
+  "subject": "backpack",
+  "prompt_idx": 7,
+  "seed": 0
+ },
+ "2": {
+  "left": "ip_adapter",
+  "subject": "fancy_boot",
+  "prompt_idx": 0,
+  "seed": 3
+ },
+ "3": {
+  "left": "dreambooth",
+  "subject": "pink_sunglasses",
+  "prompt_idx": 2,
+  "seed": 1
+ },
+ "4": {
+  "left": "ip_adapter",
+  "subject": "shiny_sneaker",
+  "prompt_idx": 7,
+  "seed": 2
+ },
+ "5": {
+  "left": "ip_adapter",
+  "subject": "shiny_sneaker",
+  "prompt_idx": 1,
+  "seed": 2
+ },
+ "6": {
+  "left": "ip_adapter",
+  "subject": "backpack",
+  "prompt_idx": 6,
+  "seed": 0
+ },
+ "7": {
+  "left": "ip_adapter",
+  "subject": "colorful_sneaker",
+  "prompt_idx": 4,
+  "seed": 0
+ },
+ "8": {
+  "left": "dreambooth",
+  "subject": "pink_sunglasses",
+  "prompt_idx": 8,
+  "seed": 2
+ },
+ "9": {
+  "left": "ip_adapter",
+  "subject": "pink_sunglasses",
+  "prompt_idx": 9,
+  "seed": 1
+ },
+ "10": {
+  "left": "dreambooth",
+  "subject": "pink_sunglasses",
+  "prompt_idx": 5,
+  "seed": 2
+ },
+ "11": {
+  "left": "dreambooth",
+  "subject": "fancy_boot",
+  "prompt_idx": 6,
+  "seed": 2
+ },
+ "12": {
+  "left": "dreambooth",
+  "subject": "pink_sunglasses",
+  "prompt_idx": 6,
+  "seed": 3
+ },
+ "13": {
+  "left": "ip_adapter",
+  "subject": "shiny_sneaker",
+  "prompt_idx": 0,
+  "seed": 3
+ },
+ "14": {
+  "left": "ip_adapter",
+  "subject": "pink_sunglasses",
+  "prompt_idx": 1,
+  "seed": 3
+ },
+ "15": {
+  "left": "dreambooth",
+  "subject": "fancy_boot",
+  "prompt_idx": 8,
+  "seed": 3
+ },
+ "16": {
+  "left": "ip_adapter",
+  "subject": "colorful_sneaker",
+  "prompt_idx": 5,
+  "seed": 2
+ },
+ "17": {
+  "left": "ip_adapter",
+  "subject": "backpack",
+  "prompt_idx": 0,
+  "seed": 3
+ },
+ "18": {
+  "left": "ip_adapter",
+  "subject": "backpack",
+  "prompt_idx": 5,
+  "seed": 0
+ },
+ "19": {
+  "left": "ip_adapter",
+  "subject": "shiny_sneaker",
+  "prompt_idx": 9,
+  "seed": 1
+ },
+ "20": {
+  "left": "ip_adapter",
+  "subject": "backpack",
+  "prompt_idx": 9,
+  "seed": 0
+ }
+}

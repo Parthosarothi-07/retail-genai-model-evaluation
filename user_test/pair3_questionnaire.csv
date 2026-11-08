@@ -1,0 +1,9 @@
+aspect,question,system_A_GAT (1-5),system_B_FAGCN (1-5),evidence I looked at,comment
+queue_quality,How useful is the top-5% review queue for a trust-and-safety reviewer?,,4,"t1 Precision@5%, f5 curves",
+missed_fraud,How comfortable would I be with the fraud this model misses?,,4,"t1 recall, t4 fairness",
+false_alarms,How acceptable is the false-alarm rate for genuine customers?,,3,"t1 cost, runs.csv FP",
+explainability,Could I explain to a colleague why a user was flagged (edge weights / attention)?,,5,"t6, f6",
+robustness,How much would I trust it if fraudsters add camouflage links?,,5,"t5, f3",
+fairness,How fairly does it treat users with different activity levels?,,4,"t4, f4",
+ease_of_use,How easy is it to train and run on our hardware?,,4,t3 efficiency,
+overall,Overall: would I deploy it (with human review)?,,4,all,

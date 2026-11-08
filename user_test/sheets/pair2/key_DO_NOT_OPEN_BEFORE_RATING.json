@@ -1,0 +1,42 @@
+{
+ "1": {
+  "left": "ddpm",
+  "class": "T-shirt/top"
+ },
+ "2": {
+  "left": "flow_matching",
+  "class": "Trouser"
+ },
+ "3": {
+  "left": "flow_matching",
+  "class": "Pullover"
+ },
+ "4": {
+  "left": "flow_matching",
+  "class": "Dress"
+ },
+ "5": {
+  "left": "ddpm",
+  "class": "Coat"
+ },
+ "6": {
+  "left": "ddpm",
+  "class": "Sandal"
+ },
+ "7": {
+  "left": "flow_matching",
+  "class": "Shirt"
+ },
+ "8": {
+  "left": "flow_matching",
+  "class": "Sneaker"
+ },
+ "9": {
+  "left": "flow_matching",
+  "class": "Bag"
+ },
+ "10": {
+  "left": "flow_matching",
+  "class": "Ankle boot"
+ }
+}
